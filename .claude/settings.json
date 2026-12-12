@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -v -E '\\\\.\\(png|jpg|jpeg|svg|ico|webp|woff2?\\)$')"
+    ]
+  }
+}

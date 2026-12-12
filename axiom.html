@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIOM · Evidence Retrieval for Health Education · HARMONI Lab</title>
+    <meta name="description" content="AXIOM is a proprietary clinical evidence-retrieval server that grounds AI health education in verified sources, connects fragmented women's health research, and blocks answers that cite retracted studies. It educates; it does not diagnose.">
+    <link rel="canonical" href="https://harmonilab.org/axiom.html">
+    <meta property="og:title" content="AXIOM · Evidence Retrieval for Health Education · HARMONI Lab">
+    <meta property="og:description" content="AXIOM is a proprietary clinical evidence-retrieval server that grounds AI health education in verified sources, connects fragmented women's health research, and blocks answers that cite retracted studies. It educates; it does not diagnose.">
+    <meta property="og:url" content="https://harmonilab.org/axiom.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,0..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+<body class="selection:bg-plum-200 selection:text-plum-900" data-source="AXIOM page">
+<a class="skip bg-ink text-paper px-4 py-2 rounded-full text-sm" href="#main">Skip to content</a>
+<nav class="fixed w-full z-50 bg-paper/90 backdrop-blur-md border-b border-rule" aria-label="Main">
+    <div class="wrap">
+        <div class="flex items-center justify-between h-20">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="images/brain_logo_small.png" alt="" width="40" height="40" class="w-10 h-10 object-contain rounded-lg">
+                <span class="font-display text-xl tracking-tight text-ink">HARMONI <span class="font-bold text-plum-600">Lab</span></span>
+            </a>
+            <div class="hidden lg:flex items-center gap-8 text-[13px] tracking-wide">
+                <a href="index.html" class="navlink ink-link text-ink/75 hover:text-ink">Home</a>
+                <a href="axiom.html" aria-current="page" class="navlink ink-link text-ink/75 hover:text-ink">AXIOM</a>
+                <a href="shedecoded.html" class="navlink ink-link text-ink/75 hover:text-ink">SheDecoded</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="#contact" class="hidden sm:inline-flex btn btn-dark !py-2.5">Contact</a>
+                <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu" class="lg:hidden p-2 text-ink">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-paper border-t border-rule">
+        <div class="px-6 py-6 space-y-3">
+            <a href="index.html" class="navlink block py-2 font-display text-2xl text-ink">Home</a>
+            <a href="axiom.html" aria-current="page" class="navlink block py-2 font-display text-2xl text-ink">AXIOM</a>
+            <a href="shedecoded.html" class="navlink block py-2 font-display text-2xl text-ink">SheDecoded</a>
+            <a href="#contact" class="block py-2 font-display text-2xl text-ink">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<main id="main">
+<header class="pt-36 lg:pt-44 pb-20">
+    <div class="wrap">
+        <div class="flex flex-wrap items-center gap-3 border-b border-rule pb-4 mb-12">
+            <span class="eyebrow">AXIOM · Built by HARMONI Lab</span>
+            <span class="badge">Proprietary</span>
+            <span class="tag">For education · Does not diagnose</span>
+        </div>
+        <h1 class="h1 max-w-5xl">Health AI is only as trustworthy as the <strong>evidence beneath it.</strong></h1>
+        <p class="lead max-w-2xl mt-10">AXIOM is a clinical evidence-retrieval server. It supports educational clinical decision-making by grounding AI health education in verified, citable sources, connecting research that is fragmented across medical silos, and refusing to answer from studies that have been retracted.</p>
+        <div class="flex flex-wrap gap-3 mt-10">
+            <a href="#contact" class="btn btn-dark">Contact us</a>
+            <a href="#how" class="btn btn-ghost">How it works</a>
+        </div>
+    </div>
+</header>
+
+<section id="problem" class="section bg-cream" aria-labelledby="problem-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 01 · The problem</p>
+        <h2 id="problem-h" class="h2 max-w-4xl mb-8">Healthcare AI gives confident answers from <strong>outdated or unreliable evidence.</strong></h2>
+        <div class="grid md:grid-cols-3 gap-6 mt-12">
+            <div class="panel bg-paper"><p class="sec-num mb-3">01</p><h3 class="font-display text-2xl mb-3">Silent citation risk</h3><p class="body-text text-[15px]">A retracted paper does not leave a model's training data or a retrieval index. It sits there, indistinguishable from valid evidence, and gets cited with the same confidence.</p></div>
+            <div class="panel bg-paper"><p class="sec-num mb-3">02</p><h3 class="font-display text-2xl mb-3">Fragmented research</h3><p class="body-text text-[15px]">Women's health evidence is split across specialties such as cardiology, neurology, and endocrinology. An answer built from one silo misses what the others know.</p></div>
+            <div class="panel bg-paper"><p class="sec-num mb-3">03</p><h3 class="font-display text-2xl mb-3">No standard fix</h3><p class="body-text text-[15px]">Most retrieval pipelines are built for speed and relevance, not evidentiary integrity. Retraction checking is not a default feature of them.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="how" class="section" aria-labelledby="how-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 02 · How it works</p>
+        <h2 id="how-h" class="h2 max-w-4xl mb-12">A fail-closed gate between your AI and <strong>the evidence it relies on.</strong></h2>
+        <div class="grid lg:grid-cols-3 gap-6">
+            <div class="panel"><p class="sec-num mb-3">01</p><h3 class="font-display text-2xl mb-3">Retrieves verified sources</h3><p class="body-text text-[15px]">Answers are built from a maintained evidence base of citable research, not from whatever a model remembers from training.</p></div>
+            <div class="panel"><p class="sec-num mb-3">02</p><h3 class="font-display text-2xl mb-3">Connects medical silos</h3><p class="body-text text-[15px]">Evidence is linked across specialties, so an answer about the menopausal transition can draw on cardiovascular, neurological, and endocrine research together.</p></div>
+            <div class="panel"><p class="sec-num mb-3">03</p><h3 class="font-display text-2xl mb-3">Fails closed on retractions</h3><p class="body-text text-[15px]">A retraction gate checks every source an answer would cite. If a source has been withdrawn, or its status cannot be confirmed, the answer is blocked rather than quietly downgraded.</p></div>
+        </div>
+        <div class="mt-12 rounded-2xl border border-rule bg-cream p-7 lg:p-10">
+            <p class="eyebrow mb-6">System overview</p>
+            <ol class="grid md:grid-cols-4 gap-4 mono text-[12px] tracking-wider uppercase text-center">
+                <li class="rounded-xl border border-rule bg-paper p-5">Learner or educator question</li>
+                <li class="rounded-xl border border-plum-300 bg-plum-50 p-5 text-plum-700">Evidence retrieval across silos</li>
+                <li class="rounded-xl border border-plum-600 bg-plum-600 text-paper p-5">Retraction gate · fail-closed</li>
+                <li class="rounded-xl border border-rule bg-paper p-5">Cited educational answer</li>
+            </ol>
+            <p class="text-[14px] text-ink/60 mt-6">Full architecture, evaluation results, and integration details are shared with partners under NDA as part of a technical review.</p>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="section" aria-labelledby="edu-h">
+    <div class="wrap grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5">
+            <p class="sec-num mb-4">§ 03 · Scope</p>
+            <h2 id="edu-h" class="h2">Built for <strong>education</strong>, not individual clinical advice.</h2>
+        </div>
+        <div class="lg:col-span-7">
+            <p class="body-text mb-5">Our benchmarks showed how unevenly health AI performs across patients (YentlBench) and across medical specialties (MenoBench), both <a href="index.html#benchmarks" class="text-plum-600 underline underline-offset-4">open benchmarks</a>. Those results led us to orient AXIOM toward health education rather than guidance for any one person.</p>
+            <div class="grid sm:grid-cols-2 gap-5 mt-8">
+                <div class="panel"><p class="eyebrow mb-3">AXIOM does</p><ul class="body-text text-[15px] space-y-2 list-disc pl-5"><li>Retrieve and cite verified research</li><li>Connect evidence across specialties</li><li>Block answers that cite retracted work</li><li>Support teaching and learning</li></ul></div>
+                <div class="panel"><p class="eyebrow mb-3">AXIOM does not</p><ul class="body-text text-[15px] space-y-2 list-disc pl-5"><li>Diagnose or treat any condition</li><li>Advise on an individual's care</li><li>Replace a clinician's judgment</li><li>Make clinical decisions on its own</li></ul></div>
+            </div>
+            <p class="text-[14px] text-ink/60 mt-6">See our <a href="disclaimer.html" class="underline underline-offset-4">Medical &amp; Research Disclaimer</a>.</p>
+        </div>
+    </div>
+</section>
+
+<section id="who" class="section bg-cream" aria-labelledby="who-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 04 · Who it's for</p>
+        <h2 id="who-h" class="h2 max-w-3xl mb-12">Teams whose educational content <strong>has to hold up under review.</strong></h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="panel bg-paper"><h3 class="font-display text-2xl mb-3">Health education platforms</h3><p class="body-text text-[15px]">Products that teach patients or the public about health and need every citation to be current and defensible.</p></div>
+            <div class="panel bg-paper"><h3 class="font-display text-2xl mb-3">Medical and clinical training programs</h3><p class="body-text text-[15px]">Programs that want learners to see what the evidence says, across specialties, with its status in view.</p></div>
+            <div class="panel bg-paper"><h3 class="font-display text-2xl mb-3">Digital health teams</h3><p class="body-text text-[15px]">Teams building AI-generated health content who need evidentiary integrity as a requirement, not an afterthought.</p></div>
+            <div class="panel bg-paper"><h3 class="font-display text-2xl mb-3">Research and evaluation groups</h3><p class="body-text text-[15px]">Groups surfacing scientific literature to end users, where a single withdrawn citation is a trust problem.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="partner" class="section bg-ink text-paper on-dark" aria-labelledby="partner-h">
+    <div class="wrap max-w-3xl">
+        <h2 id="partner-h" class="font-display font-light text-[clamp(1.9rem,4.5vw,3.25rem)] leading-[1.05] tracking-tightest mb-6"><span class="font-bold text-plum-300">Questions?</span></h2>
+        <p class="text-[17px] leading-[1.65] text-paper/70 mb-5">We'd be glad to hear from you.</p>
+        <a href="#contact" class="btn btn-light mt-4">Contact us</a>
+        <p class="text-xs text-paper/45 mt-6">Please do not include health information in your message.</p>
+    </div>
+</section>
+</main>
+<footer id="contact" class="bg-ink text-paper border-t border-paper/10 on-dark">
+    <div class="wrap pt-24 pb-10">
+        <div class="grid lg:grid-cols-12 gap-12 mb-20">
+            <div class="lg:col-span-5">
+                <div class="flex items-center gap-3 mb-6"><img src="images/brain_logo_small.png" alt="" width="48" height="48" class="w-12 h-12 object-contain rounded-lg"><span class="font-display text-3xl text-paper">HARMONI <span class="font-bold text-plum-300">Lab</span></span></div>
+                <p class="text-paper/65 max-w-md text-[15px] leading-relaxed">Independent research lab measuring the gender data gap in clinical AI. Atlanta, Georgia.</p>
+                <div class="flex gap-3 mt-8">
+                    <a href="https://ga.linkedin.com/company/harmoni-lab" target="_blank" rel="noopener" aria-label="HARMONI Lab on LinkedIn" class="w-10 h-10 rounded-full border border-paper/20 text-paper/70 flex items-center justify-center hover:bg-paper hover:text-ink transition-colors"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452z"/></svg></a>
+                    <a href="https://github.com/harmoni-lab" target="_blank" rel="noopener" aria-label="HARMONI Lab on GitHub" class="w-10 h-10 rounded-full border border-paper/20 text-paper/70 flex items-center justify-center hover:bg-paper hover:text-ink transition-colors"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+                </div>
+            </div>
+            <div class="lg:col-span-2">
+                <p class="eyebrow text-plum-300 mb-5">Research</p>
+                <ul class="space-y-3 text-[14px] text-paper/70">
+                    <li><a href="axiom.html" class="ink-link hover:text-paper">AXIOM</a></li>
+                    <li><a href="shedecoded.html" class="ink-link hover:text-paper">SheDecoded</a></li>
+                </ul>
+            </div>
+            <div class="lg:col-span-5">
+                <p class="eyebrow text-plum-300 mb-5">Contact</p>
+                <form data-form="contact" class="space-y-5" novalidate>
+                    <div><label class="sr-only" for="c-name">Your name</label><input id="c-name" name="name" type="text" autocomplete="name" placeholder="Your Name" class="field"><div class="text-xs text-red-300 mt-1 hidden" data-err="name"></div></div>
+                    <div><label class="sr-only" for="c-email">Your email</label><input id="c-email" name="email" type="email" autocomplete="email" placeholder="Your Email" class="field"><div class="text-xs text-red-300 mt-1 hidden" data-err="email"></div></div>
+                    <div><label class="sr-only" for="c-msg">Your message</label><textarea id="c-msg" name="message" rows="3" placeholder="Your Message" class="field resize-none"></textarea><div class="text-xs text-red-300 mt-1 hidden" data-err="message"></div></div>
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                    <button type="submit" class="btn btn-light disabled:opacity-50">Send Message</button>
+                    <p class="text-xs text-paper/40">By sending, you agree to our <a href="privacy.html" class="underline hover:text-paper">Privacy Policy</a>. Please do not include health information.</p>
+                    <p data-status class="text-xs hidden" role="status"></p>
+                    <noscript><p class="text-xs text-paper/60">The form needs JavaScript. You can also email <a class="underline" href="mailto:privacy@harmonilab.org">privacy@harmonilab.org</a>.</p></noscript>
+                </form>
+            </div>
+        </div>
+        <div class="border-t border-paper/15 mt-10 pt-8 flex flex-col md:flex-row justify-between items-center gap-2 text-[12px] text-paper/45 tracking-wide">
+            <p>&copy; <span data-year>2026</span> HARMONI Lab LLC. All rights reserved.</p>
+            <p class="flex gap-5"><a href="privacy.html" class="ink-link hover:text-paper">Privacy</a><a href="terms.html" class="ink-link hover:text-paper">Terms</a><a href="disclaimer.html" class="ink-link hover:text-paper">Disclaimer</a></p>
+            <p>Educational and research content. Not medical advice.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<nav class="fixed w-full z-50 bg-paper/90 backdrop-blur-md border-b border-rule" aria-label="Main">
+    <div class="wrap">
+        <div class="flex items-center justify-between h-20">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="images/brain_logo_small.png" alt="" width="40" height="40" class="w-10 h-10 object-contain rounded-lg">
+                <span class="font-display text-xl tracking-tight text-ink">HARMONI <span class="font-bold text-plum-600">Lab</span></span>
+            </a>
+            <div class="hidden lg:flex items-center gap-8 text-[13px] tracking-wide">
+                <a href="index.html" data-page="index.html" class="navlink ink-link text-ink/75 hover:text-ink">Home</a>
+                <a href="axiom.html" data-page="axiom.html" class="navlink ink-link text-ink/75 hover:text-ink">AXIOM</a>
+                <a href="shedecoded.html" data-page="shedecoded.html" class="navlink ink-link text-ink/75 hover:text-ink">SheDecoded</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="#contact" class="hidden sm:inline-flex btn btn-dark !py-2.5">Contact</a>
+                <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu" class="lg:hidden p-2 text-ink">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-paper border-t border-rule">
+        <div class="px-6 py-6 space-y-3">
+            <a href="index.html" data-page="index.html" class="navlink block py-2 font-display text-2xl text-ink">Home</a>
+            <a href="axiom.html" data-page="axiom.html" class="navlink block py-2 font-display text-2xl text-ink">AXIOM</a>
+            <a href="shedecoded.html" data-page="shedecoded.html" class="navlink block py-2 font-display text-2xl text-ink">SheDecoded</a>
+            <a href="#contact" class="block py-2 font-display text-2xl text-ink">Contact</a>
+        </div>
+    </div>
+</nav>

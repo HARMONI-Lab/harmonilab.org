@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}">
+    <link rel="canonical" href="https://harmonilab.org/{{canonical}}">
+    <meta property="og:title" content="{{title}}">
+    <meta property="og:description" content="{{description}}">
+    <meta property="og:url" content="https://harmonilab.org/{{canonical}}">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,0..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+<body class="selection:bg-plum-200 selection:text-plum-900" data-source="{{source}}">
+<a class="skip bg-ink text-paper px-4 py-2 rounded-full text-sm" href="#main">Skip to content</a>
+{{> nav}}
+<main id="main">
+{{content}}
+</main>
+{{> footer}}
+<script src="assets/site.js" defer></script>
+</body>
+</html>

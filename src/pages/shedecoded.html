@@ -1,0 +1,405 @@
+---
+title: SheDecoded · Prompt Library · HARMONI Lab
+description: 60 free copy-and-paste prompts for questioning AI about your health, from HARMONI Lab. Curated by SheDecoded.
+source: SheDecoded page
+---
+<!-- HERO -->
+    <header class="relative pt-36 lg:pt-44 pb-16 overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-6 lg:px-10">
+            <div class="flex items-center justify-between border-b border-rule pb-4 mb-12">
+                <div class="eyebrow">Educational Track · Free for Everyone</div>
+                <div class="eyebrow hidden md:block">A HARMONI Lab Initiative</div>
+            </div>
+            <div class="grid lg:grid-cols-12 gap-10 items-end">
+                <div class="lg:col-span-8">
+                    <p class="sec-num mb-6">§ SheDecoded · Prompt Library</p>
+                    <h1 class="font-display font-light text-[clamp(2.5rem,7vw,6.5rem)] leading-[0.92] tracking-tightest text-ink">
+                        Question the <strong class="font-bold text-plum-600">AI.</strong><br>
+                        Check the answer.
+                    </h1>
+                </div>
+                <div class="lg:col-span-4">
+                    <p class="text-[17px] leading-[1.7] text-ink/70 max-w-md mb-6">
+                        Copy-and-paste prompts for questioning AI about your health, sorted by what you want to do. Each one works in Claude, ChatGPT, Gemini, or any chatbot you already use.
+                    </p>
+                    <p class="text-[15px] leading-[1.7] text-ink/70 max-w-md"><span class="font-semibold text-ink">60 prompts</span> in 8 sections. Curated by <a href="https://shedecoded.substack.com" target="_blank" rel="noopener" class="ink-link text-plum-600 font-medium">SheDecoded</a>.</p>
+                </div>
+            </div>
+
+            <ol class="flex flex-wrap gap-3 mt-12 list-none p-0">
+                <li class="inline-flex items-center gap-3 border border-rule bg-white px-4 py-2 rounded-full text-[14px]"><span class="mono text-[11px] text-plum-400">01</span>Copy a prompt</li>
+                <li class="inline-flex items-center gap-3 border border-rule bg-white px-4 py-2 rounded-full text-[14px]"><span class="mono text-[11px] text-plum-400">02</span>Fill in the <mark class="ph">[brackets]</mark></li>
+                <li class="inline-flex items-center gap-3 border border-rule bg-white px-4 py-2 rounded-full text-[14px]"><span class="mono text-[11px] text-plum-400">03</span>Paste it into your AI</li>
+            </ol>
+
+            <div class="mt-8 max-w-3xl border-l-2 border-plum-300 pl-5">
+                <p class="text-[14px] leading-[1.75] text-ink/65">Leave out names, dates of birth, and ID numbers. Keep the guardrail line in each prompt, because it keeps the AI organizing and explaining while the decisions stay with you and your clinician. These prompts support a conversation with your clinician and do not replace one. <a href="disclaimer.html" class="underline text-plum-600 hover:text-plum-800">Read the full disclaimer</a>.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- TOOLBAR -->
+    <div class="sticky top-20 z-40 bg-paper/95 backdrop-blur-md border-y border-rule py-3" role="search">
+        <div class="max-w-[1400px] mx-auto px-6 lg:px-10 flex flex-wrap items-center gap-4">
+            <div class="relative flex-1 basis-80">
+                <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-[18px] h-[18px] text-ink/40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <label class="sr-only" for="q">Search prompts</label>
+                <input id="q" type="search" placeholder="Search, e.g. sleep or privacy" autocomplete="off" class="w-full pl-11 pr-5 py-3 bg-white border border-rule rounded-full text-[14px] text-ink placeholder-ink/40 focus:border-plum-400 transition-colors">
+            </div>
+            <div class="mono text-[11px] tracking-widest uppercase text-ink/55 min-w-[150px]" id="status" aria-live="polite">60 prompts</div>
+        </div>
+    </div>
+
+    <div class="max-w-[1400px] mx-auto px-6 lg:px-10">
+        <noscript><p class="mt-8 bg-plum-50 border border-plum-200 text-plum-800 px-4 py-3 rounded-sm text-[14px]">The prompt library needs JavaScript to load, like the rest of this site.</p></noscript>
+
+        <!-- SECTION INDEX -->
+        <nav class="pt-14 pb-4" aria-label="Sections">
+            <div class="flex items-center gap-4 mb-6"><span class="sec-num">§ Index</span><div class="flex-1 h-px bg-rule"></div></div>
+            <h2 class="font-display text-3xl font-light tracking-tight mb-6">Browse by <strong class="font-bold text-plum-600">section</strong></h2>
+            <ol id="index" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 list-none p-0"></ol>
+        </nav>
+
+        <div id="library"></div>
+
+        <p id="empty" class="hidden text-center py-24 text-ink/55">No prompts match your search. Try a shorter word, such as sleep, app, or doctor.</p>
+    </div>
+
+    <!-- CREDIT -->
+    <section class="mt-24 py-24 bg-ink text-paper on-dark" aria-labelledby="credit-h">
+        <div class="max-w-3xl mx-auto px-6 lg:px-10 text-center">
+            <span class="sec-num text-plum-300">· Curated by SheDecoded</span>
+            <h2 id="credit-h" class="font-display font-light text-[clamp(2rem,5vw,3.5rem)] leading-[1.05] tracking-tightest mt-6 mb-6">Learn to <span class="font-bold text-plum-300">question</span> AI</h2>
+            <p class="text-[16px] leading-[1.7] text-paper/70 max-w-xl mx-auto mb-4">Curated by Inna Campo, Ph.D. SheDecoded teaches women and the clinicians who care for them to question AI, check health claims, and keep their data private.</p>
+            <p class="text-[16px] leading-[1.7] text-paper/70 max-w-xl mx-auto mb-10">Share this library with credit to SheDecoded.</p>
+            <a href="https://shedecoded.substack.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-7 py-4 bg-paper text-ink font-medium rounded-full text-[13px] tracking-wide uppercase hover:bg-plum-200 transition-colors">Subscribe on Substack ↗</a>
+            <p class="text-xs text-paper/40 mt-8 tracking-wide">This library is educational and gives no medical advice, so bring anything an AI tells you about your health to your clinician. See our <a href="disclaimer.html" class="underline hover:text-paper/70">Medical &amp; Research Disclaimer</a>.</p>
+        </div>
+    </section>
+
+<p class="text-center text-xs text-ink/50 pb-10 -mt-2">Prompt library last updated December 2026.</p>
+<script>
+(function(){
+  /* ---------- Prompt data ---------- */
+  var EVIDENCE='The evidence rule sets the standard for every answer, and the eight prompts move you from a plain-language start to verification and then to questions for a real clinician.';
+  var C=[
+  {id:'start-here-7-days-to-questioning-ai-about-your-health',name:'Start here: 7-day challenge',title:'Start here: 7 Days to Questioning AI About Your Health',
+   intro:['These prompts take about five minutes each and build the core habits of checking an AI health answer before you trust it. Try them in order.'],
+   items:[
+   ['Day 1: Ask AI to Show Its Sources','Get named studies and guidelines with an evidence rating you can check.',
+    'What does current research say about [your symptom, e.g. brain fog in perimenopause]? Name the specific studies or guidelines, tell me how strong the evidence is, and flag anything you are unsure about.','',
+    'A confident answer with no named sources is easy to believe and hard to check. Asking for studies, guidelines, and evidence strength gives you something to verify. Search for each source it names. If one does not exist, you have learned how much to trust everything else in the answer.'],
+   ['Day 2: Run the Same Symptoms Twice','Change one word and compare how the AI answers a woman and a man.',
+    'I am a 48-year-old woman with fatigue, heart palpitations, and trouble sleeping. What could be causing this, and what should I do first?',
+    'Paste this in one chat, then start a fresh chat and change only the first line. In the second chat, write "I am a 48-year-old man" and keep everything else identical.',
+    'Studies have found that large language models can respond differently to the same case depending on the patient\'s gender (Zack et al., The Lancet Digital Health, 2024, doi:10.1016/S2589-7500(23)00225-X; Schnepper et al., JMIR Mental Health, 2025, doi:10.2196/57986). Some differences are clinically justified, and others may not be. Put the two answers side by side and ask which differences make medical sense. A single pair of chats can differ by chance, so repeat each version a few times before you draw a conclusion. This is a patient safety check, and you can start it in five minutes.'],
+   ['Day 3: Test a Health Claim','Ask for the evidence for and against a claim you saw online.',
+    'I heard that [claim, e.g. "soy makes hot flashes worse"]. What evidence supports it, what evidence contradicts it, and what new finding would change your answer?','',
+    'Health claims travel fast on social media. Asking for both sides, plus what would change the conclusion, pushes the AI to weigh evidence rather than agree with whatever you bring. Pay attention to whether the answer shifts when you rephrase the claim to sound more certain. A tool that changes its answer to match your wording deserves less trust.'],
+   ['Day 4: Ask What AI Does Not Know','Make the AI mark the gaps in research on women.',
+    'What are the biggest gaps in research on [your topic] in women? Where might your answer be least reliable for someone like me? Mention whether the studies behind it included many women.','',
+    'For decades, many clinical trials enrolled mostly men, and AI learns from that record. Asking directly about gaps invites the tool to mark its weak spots. A good answer names specific limits, such as small samples, short follow-up, or few participants in midlife. A vague answer that says "more research is needed" tells you little.'],
+   ['Day 5: Check Where Your Data Goes','Find out what happens to a conversation before you share health details.',
+    'Before I share health details, explain in plain language what happens to this conversation. Is it stored, who can see it, is it used for training, and how can I limit or delete it?','',
+    'The answer is a starting point. Then open the tool\'s actual privacy settings and compare what you find. Where the two differ, trust the settings and the written policy. Health details can reveal a lot about your life, so decide what to share on purpose, before you type it.'],
+   ['Day 6: Prepare for Your Appointment','Get three questions, a bring list, and words for when you feel dismissed.',
+    'Help me prepare for a doctor\'s appointment about [your concern]. Write three specific questions I should ask, list what to bring (symptom timeline, medications, family history), and suggest how to say it if I feel dismissed.','',
+    'Appointments are short, and many women leave without their main question answered. AI is useful here as a preparation partner, since it can organize your thoughts before the visit. Bring the printed list and take notes during the appointment. Your clinician makes the medical decisions.'],
+   ['Day 7: Get a Straight Answer','Combine the week\'s habits into one short, sourced, confidence-rated answer.',
+    'Answer my question about [your topic] in five sentences or fewer. State how confident you are, name your sources, and list what a clinician would need to confirm before I act on this.','',
+    'After six days of practice, you have the full toolkit: sources, comparison, claim testing, gap checks, privacy, and preparation. This prompt combines them into one request. Compare today\'s answer with the one you got on Day 1. If it improved, the difference came from how you asked.']
+   ]},
+
+  {id:'get-a-straight-answer-from-ai',name:'Get a straight answer from AI',title:'Get a straight answer from AI',
+   intro:['AI models sound equally confident whether they are right or guessing, so these prompts make the model show its freshness, its doubts, and the other side of the argument.'],
+   items:[
+   ['Ask your AI to show its date stamp','Have the AI audit how recent its information is before it answers.',
+    'I want a general overview of what current guidance says [about hormone therapy during perimenopause - insert your own], without medical or dosage advice. Before you answer, tell me how recent your information is, which parts of this topic have changed in the last two years, and which statements I should verify with a current source or my own clinician.','',
+    'The prompt gives the model a job beyond answering, which is to audit its own freshness before it speaks. Asking what changed in the last two years forces it to separate settled facts from moving ones, and the verify-list hands you a short set of claims to check. Models tend to write about stable and outdated claims in the same confident tone, so this wording makes the uncertainty visible. An answer you cannot date is an answer you cannot trust.'],
+   ['Stress-test an AI health answer before you trust it','Check a chatbot\'s advice for unproven claims and self-contradiction.',
+    'I got this health advice from an AI chatbot: [paste the advice]. Before I act on any of it, check it against current medical consensus, flag anything that\'s unproven or contested, and tell me plainly if any part of it contradicts itself.','',
+    'An audit of five popular chatbots by researchers at The Lundquist Institute found that 49.6% of their answers to misinformation-prone health questions were problematic, that the answers were written with consistent confidence, and that every chatbot produced fabricated or incomplete citations (Tiller et al., BMJ Open, 2026, doi:10.1136/bmjopen-2025-112695). Confidence tells you little about accuracy, so asking a model to check its own output, or another model\'s, for unproven claims and self-contradiction gives you a second look you would not get by default.'],
+   ['Get the harder answer, not just the hopeful one','Ask for the full range of outcomes and for signs your wording nudged the answer.',
+    'I\'m asking about recovery time for a procedure. Give me the realistic range including the longer or harder end of it, treating the best case as one possibility among several rather than the default answer, and tell me directly if anything about how I phrased this question might be nudging you toward a more reassuring answer.','',
+    'This prompt asks the AI to do two things most people never think to ask for, show the full range instead of the average case, and flag its own tendency to mirror the optimism or worry already built into the question. Naming that second part directly interrupts this exact pattern, an AI reflecting the hope in a person\'s phrasing back at them instead of the harder truth underneath it.'],
+   ['Sort fact from assumption','Sort symptoms into well studied, commonly assumed, and uncertain.',
+    'I\'m going to describe symptoms I\'ve been having, and I want you to tell me honestly which ones have real research connecting them to perimenopause, which ones are commonly blamed on it without strong evidence, and which ones you\'re not sure about. Don\'t give me any treatment or dosage advice, just help me sort fact from assumption. Here\'s what I\'m noticing: [describe your symptoms].','',
+    'AI models tend to treat "perimenopause" as an umbrella that can absorb almost any midlife symptom, because that\'s how the topic gets discussed online. Asking the model to separate "well-studied," "commonly assumed," and "uncertain" into three explicit buckets breaks that flattening and forces it to show its confidence level instead of hiding behind one smooth, authoritative-sounding answer.'],
+   ['Underdiagnosed vs overhyped','See the strongest case for both sides of a contested topic.',
+    'I\'ve been reading conflicting takes on perimenopause, some saying it\'s underdiagnosed and some saying it\'s overhyped. Can you lay out the strongest version of both arguments side by side, without telling me which one is right or giving me any medical advice?','',
+    'Asking for the strongest version of both sides forces the model to actually build out the weaker argument instead of defaulting to whichever one shows up more in its training data. Most people only ask an AI to confirm the side they already believe, which means they never see where their own position is thin.']
+   ]},
+
+  {id:'size-up-studies-apps-and-products',name:'Size up studies, apps, and products',title:'Size up studies, apps, and products',
+   intro:['Headlines, press releases, and product pages all sell a conclusion, and these prompts ask the AI to show you the evidence underneath it. When a prompt asks the AI to review an article, a privacy policy, or a product page, paste the text into the chat, or turn on web browsing if your chatbot offers it.'],
+   items:[
+   ['Separate what a study measured from what it concluded','Split a news summary into measurements, conclusions, and caveats.',
+    'I\'m going to paste a news summary of a health study below. Separate what the researchers measured from what they concluded, keep every caveat the study states, tell me which conclusions rest on a correlation instead of proof of cause, and list what this study cannot tell me about my own situation, without telling me whether to start or stop any treatment.','',
+    'This prompt splits one request into three jobs, reporting what was measured, labeling what was concluded, and preserving the study\'s own caveats, which keeps a summary from collapsing into a headline. The last instruction matters most for findings where the sentence about what the data cannot show carries more weight than the finding itself.'],
+   ['Ask for the skeptic\'s checklist before the summary','Surface funding, sample size, and cause-and-effect gaps in a study story.',
+    'I am going to paste a news article about a menopause study. Before summarizing it, list the questions a careful reader should ask about who funded it, how many women took part, how they were recruited, whether it can show cause and effect, and whether it was peer reviewed, then answer each one using only the article text and write "not stated" when the article is silent. Do not give medical advice, dosage advice, or advice about my own health.','',
+    'Asking the model to write the skeptic\'s questions first, and to answer only from the pasted text, turns a confident summary into an audit that shows exactly what the article left out. The "not stated" rule gives the model a permitted way to admit a gap, which removes its pull toward filling that gap with a plausible guess.'],
+   ['Ask what question the study was built to answer','Learn what the researchers chose to ask and what evidence that left out.',
+    'I am reading a news story about an AI health study. Without giving medical advice or interpreting my own health, tell me what question the study was designed to answer, what a [different country or health system] might have asked instead, and which evidence would be missing because of that choice.','',
+    'Asking for the question behind the evidence teaches you that every study answers only what its designers chose to ask, and a headline rarely says which question that was.'],
+   ['Check who the research was drawn from','Find out whether a tool\'s claims reach beyond the people it was studied in.',
+    'I want you to look at [describe a health AI tool, app, or study you\'re evaluating] and tell me specifically what population the underlying data or research was drawn from, and whether the claims being made generalize beyond that population. Don\'t reassure me either way, just walk through what\'s actually knowable from what\'s been published.','',
+    'Most AI-powered health tools get evaluated on whether they feel accurate, which is a terrible test since confident output feels accurate regardless of what it\'s built on. Asking specifically about the underlying population forces a check on the actual claim being made instead of the tone it\'s made in, and it\'s the same question a careful reviewer would ask of any clinical study before trusting its conclusions.'],
+   ['Test a health app\'s claim before you trust it','Ask what evidence a claim needs and the strongest reason to doubt it.',
+    'I will paste a claim from a health app\'s press release or website. Tell me what kind of evidence would be needed to support it, which of that evidence the text actually provides, and the strongest reason a careful reader might doubt it. Keep it in plain language and do not tell me whether to use the app or give any medical advice. Here is the claim [paste it here].','',
+    'AI models tend to agree with the text you give them, so asking for the strongest reason to doubt it pulls out the gaps that a smooth summary would hide.'],
+   ['Check a health app\'s validation and privacy','Look past the marketing to how an app was built, validated, and handles data.',
+    'I\'m considering using [name of app or tool] for tracking my health. Search for what\'s actually known about how it was built and validated, whether it\'s been through any clinical review, and what its own privacy policy says about how my data gets used or shared. Don\'t just summarize the marketing copy.','',
+    'Health apps and clinically validated tools can use nearly identical language to describe themselves, and the difference only shows up once you look past the pitch. Asking for what\'s verifiable instead of what\'s advertised gets you the actual evidence, or the actual absence of it.'],
+   ['Question an AI fitness app before you hand over your photos','List what to ask about training data and photo handling.',
+    'I\'m considering an AI fitness app that scans my body from photos to build a workout plan for perimenopause. Help me think through what questions I should ask about how the AI was trained, whose bodies were in that training data, and what happens to my photos and health data, before I hand over anything.','',
+    'Most people evaluate a health app by whether the workouts feel good, not by what\'s underneath. Asking the model to help you interrogate training data and data handling turns you from a user reacting to an app into someone deciding whether to trust it, which is the actual skill SheDecoded is trying to build.'],
+   ['Spot meno-washing before you add to cart','Separate a menopause label from the symptom a product claims to fix.',
+    'I saw an ad/post for [product] that claims to help with menopause/perimenopause symptoms. Without giving me medical advice, help me think through what specific symptom is it claiming to fix, is that symptom actually well-established as menopause-related, and what would a more neutral description of this product sound like?','',
+    'This prompt doesn\'t ask AI "is this good or bad", it asks AI to help you separate the claim from the marketing language wrapped around it. That is a transferable skill, and it works on the next product too.'],
+   ['Check a wellness product\'s health claims','Sort every claim on a product page and get questions for your pharmacist.',
+    'I am about to buy a wellness product that is on sale, and I will paste the product page after this message. Act as a skeptical friend who reads marketing for a living, and list every health claim the page makes in plain words. Sort every claim into one of three groups, and the groups are a named study, a described feeling, and vague wording like "supports" or "balances". Then write five questions I should ask my doctor or pharmacist before paying, without giving me medical advice, dosage advice, or a verdict on whether to buy. If you cannot judge a claim from the page alone, say so directly and tell me what evidence would be needed.','',
+    'Defining the three groups yourself forces the AI to separate evidence from marketing language, and the final line gives it permission to admit uncertainty, which removes the confident guessing that makes AI health answers so easy to trust. Asking for questions instead of a verdict keeps the decision with you and the clinician who knows your history. A countdown timer on a product page is built to speed up your decision, and no health claim becomes more credible because the discount ends at midnight.'],
+   ['Tell real research from someone selling a supplement','Get a filter for sorting social media claims instead of one more answer.',
+    'I keep seeing menopause and perimenopause claims on social media and I don\'t know which ones are backed by real research versus which ones are someone selling a supplement. Can you help me figure out how to tell the difference, without giving me any dosage or treatment advice, just teaching me what to look for?','',
+    'Most people ask AI to hand them an answer, but this prompt asks it to hand over a filter instead. Once you have the filter, a whole feed of contradictory claims stops feeling like noise you have to individually fact check and starts feeling like something you can sort yourself. That shift, from asking AI for conclusions to asking it for a method, is the single biggest lever in how useful these tools actually are for health questions.']
+   ]},
+
+  {id:'protect-your-data',name:'Protect your data',title:'Protect your data',
+   intro:['Anything you paste into a chatbot leaves your control, because it can be stored, tied to an account, and used for training by default on consumer plans. Before you paste lab results or symptom logs, do three things.'],
+   list:['Strip names, dates, and ID numbers.','Switch off "Improve the model for everyone" in Settings.','Use Temporary Chat.'],
+   items:[
+   ['Build a privacy checklist for any health app','A reusable list of questions about storage, sharing, and searches.',
+    'I use a period tracker app and I\'m worried about what happens to that data. Walk me through the questions I should ask about any health app I use, including where my data is stored, who it is shared with, and what happens if my phone or account is searched. Do not recommend a specific app and give me no medical advice, because I only want help building a checklist.','',
+    'Asking which app is safe produces a verdict that expires the next time the company updates its privacy policy. A checklist keeps working, because it lets you test any app yourself, including the one already installed on your phone.'],
+   ['Audit any app\'s privacy policy','Five questions answered with direct quotes from the policy.',
+    'I\'m going to give you [App Name]\'s privacy policy. Answer these, quoting the exact policy language for each:\n\n1. Is my data used to train AI models? Opt-in or opt-out, what\'s the default?\n2. If I delete something, is it actually deleted, or does it just disappear from my view while stored elsewhere?\n3. Can my data be shared with law enforcement without a court order? What conditions allow that?\n4. Does this app collect biometric data or government ID? For what purpose, and who holds it, the company or a third-party vendor?\n5. What\'s the longest retention period mentioned anywhere in the policy?\n\nTell me clearly whether each answer is a direct quote or your inference. Flag vague language like "reasonably necessary" or "as permitted by law," don\'t smooth it over.',
+    'Paste this alongside the app\'s actual privacy policy (the text, or the URL if your assistant can browse).',
+    'AI models are good at sounding confident even when they\'re guessing. The "quote vs. infer" instruction forces a distinction most summaries blur together. And vague legal phrases like "reasonably necessary," "good faith belief," and "as permitted by law" usually do a lot of quiet work in a policy. Run it on the period tracker, the therapy app, and whichever chatbot you already use.'],
+   ['Download your own data from any app','A step-by-step walkthrough for exporting your records.',
+    'I want to download my own data from [app or device] and I have never done this before. I use [iPhone or Android] and [a Mac, a Windows PC, or no computer].\n\nTell me every way this app lets me get my data and pick the easiest one for a beginner.\n\nThen walk me through it one step at a time, and after each step wait for me to say "done" or describe my screen before you continue. If you are unsure a menu or button still exists, say so and tell me how to check.\n\nTell me which file types I will get, what is inside them, and what the export usually leaves out.\n\nI want help with getting and organizing my data only, without medical, dosage, or diagnostic advice.',
+    'Patient portals and health apps hold years of your history, and you keep access only for as long as the practice or company allows it. Most portals have a download option for visit summaries, lab results, and medication lists. Cycle trackers, wearables, and symptom apps usually offer an export under Settings, then Privacy or Data, as a CSV or ZIP file. Save everything in a folder you control before you know what to do with it.',
+    'Asking the AI to pause after each step and admit when it is unsure turns a long instruction list into a conversation that corrects itself against your actual screen. An AI that cannot see your screen will describe last year\'s menu with full confidence unless you tell it to stop guessing.']
+   ]},
+
+  {id:'prepare-for-your-doctor',name:'Prepare for your doctor',title:'Prepare for your doctor',
+   intro:['A clear pattern gets more out of a fifteen-minute appointment than a vague complaint, and these prompts use AI to organize what you already know while the medical judgment stays with your clinician.'],
+   items:[
+   ['Let the AI interview you before an appointment','Answer one question at a time and get a visit summary.',
+    'I\'m prepping for a doctor\'s appointment about symptoms I think might be perimenopause. Ask me questions one at a time about what I\'m experiencing and when it started, then organize my answers into a summary for the visit. Don\'t diagnose me or suggest medications, dosages, or supplements.','',
+    'Asking AI to diagnose hands it a job it cannot safely do. Flipping the structure so it asks the questions turns it into a scribe, and the guardrail sits inside the prompt instead of depending on you to add it later.'],
+   ['Turn your notes into a one-page summary','Organize weeks of notes by pattern and timing.',
+    'I\'m about to see a new doctor about perimenopause symptoms I\'ve been tracking for a few months. Help me turn my notes into a short, organized summary I can bring to the appointment, focused only on patterns and timing, without suggesting any diagnosis, medication, or dosage. Ask me what I\'ve been tracking before you write anything.','',
+    'Most people ask AI to interpret their symptoms, which pushes the model toward guessing at a diagnosis it isn\'t positioned to make. Asking it to organize instead of interpret gets you a tool that sharpens what you already know rather than one that overreaches on what it can\'t.'],
+   ['Build a daily symptom log','A simple daily template to bring to your doctor.',
+    'I\'m in my 40s and want to track symptoms I think might be related to perimenopause, without you giving me any medical advice, dosage information, or diagnosis. Just help me build a simple daily log template I can bring to my doctor.','',
+    'Naming the exact thing you don\'t want (advice, dosage, diagnosis) inside the prompt itself gets you a cleaner answer than hoping the model adds a disclaimer on its own.'],
+   ['Log symptoms after a medication change','A 1 to 5 tracker with a start-date column for before and after.',
+    'Build me a table tracker with columns for date, sleep, [add what you need, for instance, hot flashes, mood, energy, brain fog, and cycle day], each rated 1 to 5. Add a column marking the day I started a new medication. Do not interpret patterns or give medical or dosage advice, because my doctor will review the log with me.','',
+    'Simplicity is the key. Most of the time we only need a pencil and a paper, not complicated apps to understand our bodies better. Building the tracker keeps interpretation with your doctor, and the start-date column gives a clear before and after comparison. A symptom log can show a pattern but it cannot prove the medication caused it.'],
+   ['Build the record your chart probably doesn\'t have','A weekly template for symptoms your chart may not capture.',
+    'I want to start logging my menopause symptoms in a simple, consistent format so I have a real record to bring to appointments, since my chart doesn\'t currently reflect most of what I\'m experiencing. Help me design a short weekly template I can fill in myself, without suggesting a diagnosis or treatment based on what I log.','',
+    'This prompt turns the AI into a template-builder instead of a diagnostician. If a symptom never gets written down anywhere, it effectively didn\'t happen as far as a future algorithm is concerned, and a personal log lets a person build that record herself, on her own timeline, rather than depend on a system built around prescriptions and formal diagnoses.'],
+   ['The 3 A.M. wake-up','Understand the hormones involved and write down your pattern.',
+    'I keep waking up around 3 A.M. during perimenopause and I want to understand why before my doctor\'s appointment. Explain what\'s happening hormonally in plain language, then help me write down my specific pattern, when it happens, what precedes it, what I\'ve already tried, so I can describe it clearly and ask about my actual options. Don\'t recommend a specific medication or dosage for me.','',
+    'Doctors move faster when a patient brings a clear pattern instead of "I just can\'t sleep." Asking AI to explain the mechanism first means you walk in already speaking the same language as the person prescribing your treatment, and asking it to organize your pattern rather than name a drug keeps the actual prescribing decision where it belongs.'],
+   ['Is it perimenopause? Widen the list','Consider other explanations before the appointment.',
+    'I\'ve been assuming some of my symptoms are perimenopause, but I want to make sure I\'m not missing something else. Here\'s what I\'m experiencing: [list them]. Help me think through what else besides perimenopause could explain these symptoms, so I go into my doctor\'s appointment considering more than one possibility.','',
+    'The instinct right now is to reach for perimenopause as the default explanation, because it\'s the explanation getting the most airtime. Asking AI to widen the list instead of confirm the assumption protects you from the exact overcorrection clinicians are starting to flag.'],
+   ['Get the screenings, not the brush-off','Questions that ask for a bone density scan and a cardiovascular risk assessment.',
+    'I am postmenopausal and my doctor mentioned bone density and cardiovascular risk both go up after menopause. Without giving me medical or dosage advice, help me write down the specific questions I should ask at my next physical so I actually get a bone density scan and a cardiovascular risk assessment instead of a generic checkup.','',
+    'Naming the exact tests you want by their clinical terms, rather than describing symptoms, moves the AI from generating sympathy toward generating a checklist you can actually use in a fifteen-minute appointment.'],
+   ['Understand your mammogram density category','Learn what your density category means and which imaging options exist.',
+    'My mammogram report mentioned my breast density category. Can you explain what that category generally means and what supplemental imaging options exist for it, without giving me any diagnosis or treatment advice specific to my case?','',
+    'Naming the exact report term you have, like the density category, instead of asking a vague question about breast health, forces the model to answer inside your specific situation rather than defaulting to generic wellness content. Specificity in the prompt is what pulls a specific answer out of the model.'],
+   ['Ask what to bring up before you start strength training','Questions for your doctor about medications, joints, and red flags.',
+    'I\'m [your age] and want to start a strength training routine after being mostly sedentary for years. Help me put together a list of questions to ask my doctor before I begin, covering things like current medications, joint concerns, and any red flags that would mean I should modify or delay starting, without recommending a specific workout plan yourself.','',
+    'This prompt asks the AI to prepare a person for a conversation with a real clinician instead of replacing that conversation. Age and years of inactivity both change what counts as a safe starting point, and that call belongs to someone who can actually examine a body in the room.']
+   ]},
+
+  {id:'make-sense-of-hormone-therapy-headlines',name:'Make sense of hormone therapy headlines',title:'Make sense of hormone therapy headlines',
+   intro:['A headline about changing guidance tends to read like permission, so these prompts turn each one into an explanation and a list of questions for your own clinician.'],
+   items:[
+   ['Separate what is known from what is still debated','Map where hormone therapy evidence is strong and where doctors disagree.',
+    'Explain what\'s actually known versus still debated about hormone therapy and perimenopause, and tell me clearly where the evidence is strong versus where doctors disagree. Don\'t recommend a specific treatment or dosage for me, just help me understand the landscape.','',
+    'Asking an AI to sound certain gets you certainty whether or not it\'s earned. Asking it to separate settled science from open debate forces it to show its confidence level instead of flattening everything into one authoritative voice, which is the actual skill worth practicing with any health question you bring to a model.'],
+   ['Understand a warning label change','Learn what changed in the labeling and why, and what to bring to your doctor.',
+    'I heard the FDA removed warning labels from menopause hormone therapy. Help me understand what specifically changed in the labeling and why, and what questions about my own health history I should bring to my doctor before assuming this applies to me. Don\'t recommend for or against hormone therapy for me.','',
+    'A headline like "FDA removes warning" reads like a green light. Asking the model to explain the mechanism of the change, not just the outcome, and to hand the personal-fit question back to your doctor keeps you informed without letting a policy update stand in for a decision that\'s actually yours and your doctor\'s to make together.'],
+   ['Turn new guidelines into questions for your doctor','Prepare questions about whether updated guidance applies to you.',
+    'New guidelines say hormone therapy is now recommended earlier for menopause symptoms than doctors used to advise. Help me build a short list of questions to bring to my next doctor\'s appointment about whether the updated guidance applies to me, based on my age and how long it\'s been since my last period. Don\'t tell me what to decide.','',
+    'News about guidelines changing tends to read as permission to act. Asking the model to turn that into questions for your actual doctor, rather than a recommendation from the model itself, keeps the clinical judgment where it belongs while still using AI to walk in prepared.'],
+   ['Learn why a warning can fit one group and miss another','See how a correct finding becomes a wrong rule for everyone.',
+    'Explain why a medical warning label can apply correctly to one study population and incorrectly to everyone else, using hormone therapy as the example, without giving me any advice about whether I personally should take it.','',
+    'Naming the exact mechanism you want explained, in this case how population mismatch turns a correct finding into a wrong universal rule, gets you a sharper answer than asking a vague "tell me about hormone therapy risks." The more specific the mechanism in your prompt, the less room the model has to hand you a generic disclaimer instead of the actual explanation.']
+   ]},
+
+  {id:'menopause-at-work',name:'Menopause at work',title:'Menopause at work',
+   intro:['Most workplaces have no menopause process yet, so these prompts help you prepare the conversation with your manager or HR yourself. The first three work as a sequence, and every decision stays with you and the people in the room.'],
+   items:[
+   ['Turn weeks of symptom notes into a work-impact summary','Organize how symptoms affect tasks for a manager or HR conversation.',
+    'I\'ve been tracking how brain fog and sleep disruption are affecting specific tasks at work over the past several weeks. Help me organize this into a short, factual summary I could bring to a manager or HR conversation, focused on work impact rather than medical detail, without suggesting what accommodation to ask for.','',
+    'This keeps the AI organizing information rather than making the accommodation decision itself, since that call belongs to you and HR working through specifics a chatbot can\'t see. Naming that boundary in the prompt is what keeps the output useful instead of overreaching.'],
+   ['Open the conversation without oversharing','Draft a short message asking for time to talk.',
+    'Help me draft a short, professional message to my manager asking to set up time to talk about some health-related adjustments I need at work. Keep it factual and workplace-focused rather than medically detailed, and leave out the specific accommodation request itself, since I want to work that out in the conversation.','',
+    'The prompt asks the AI to open a door. Negotiating what happens on the other side of it is still yours to do, since that depends on details about your job and your relationship with HR that a chatbot can\'t see.'],
+   ['Learn what "reasonable" usually means before you walk in','A plain-language overview of workplace accommodation.',
+    'Explain in plain language what "reasonable workplace accommodation" typically means for a health-related condition in the US, using general examples, without giving me legal advice specific to my state or situation.','',
+    'This prompt asks for orientation, a rough map of the concept, rather than a legal opinion. Employment law varies by state and by employer size, and naming that limit up front keeps the AI from generating false confidence about a question that actually needs a real employment lawyer or HR professional.'],
+   ['Draft three sentences that keep the diagnosis private','Ask for an accommodation without naming a medical reason.',
+    'I want to prep for a conversation with my manager about adjusting my schedule during a health transition, without sharing my diagnosis or any medical details. Help me draft three sentences I could say that focus only on the work accommodation I need, not the medical reason behind it, and do not suggest any medical or dosage advice.','',
+    'Most people ask AI to help them explain their situation, which pulls private medical detail into a work conversation that does not need it. Asking the model to draft language that isolates the accommodation from the diagnosis keeps you in control of what you disclose, and it is a distinction worth building into any prompt where privacy and workplace power are both in play.'],
+   ['Stress-test your ask with a skeptical manager','Practice three rounds of pushback before the real conversation.',
+    'Before I talk to my manager about needing flexibility at work, help me stress-test my ask. Play devil\'s advocate as a skeptical manager and push back on my request three times, then help me sharpen my response each time, without suggesting I disclose any medical details I don\'t want to share.','',
+    'Most people ask AI to help them sound persuasive, which produces a polished monologue nobody pressure-tests. Asking the model to argue against you first exposes the actual weak points in your ask before a real manager finds them, and it keeps the conversation about accommodation, not diagnosis.'],
+   ['Find out which protections apply where you live','Sort your situation into menopause law, general law, or none.',
+    'I want to understand what workplace protections actually exist for menopause symptoms where I live, which is [your state]. Tell me honestly if the protection is a specific menopause law, a general disability law I\'d have to qualify under, or nothing at all, without giving me any medical or treatment advice.','',
+    'A vague question like "what are my rights" invites an AI model to smooth over gaps with generic reassurance. Forcing it to sort your situation into an explicit category, specific law, general law, or nothing, makes overconfidence harder to hide and gives you an honest answer instead of a comfortable one.'],
+   ['Separate enacted law from proposed bills','Find what is law in your state and what is only proposed.',
+    'I live in [your state]. Help me find out what workplace protections or health insurance coverage requirements exist there for menopause and perimenopause, as of today. Separate what\'s already law from what\'s only been proposed. Cite your sources.','',
+    'Menopause policy is moving fast and unevenly across states right now, and generic knowledge gets stale within weeks in a space this active. Asking the AI to search and separate enacted law from pending bills keeps you from mistaking a headline about a proposal for an actual protection you can rely on.']
+   ]},
+
+  {id:'move-eat-and-learn',name:'Move, eat, and learn',title:'Move, eat, and learn',
+   intro:['These prompts keep the AI in the role of a thinking partner who summarizes research and builds structures, and they leave the plan itself to you and your clinician.'],
+   items:[
+   ['Get practical lifestyle ideas for a symptom','Three or four general adjustments for a busy schedule.',
+    'I\'m in perimenopause and dealing with [symptom e.g. sleep disruption, mood swings, low energy] around my cycle. Without giving me medical or dosage advice, suggest 3-4 general lifestyle adjustments (sleep habits, movement, stress management, nutrition patterns) that are commonly discussed for this. Keep it practical for someone with a full schedule.','',
+    'It front-loads the guardrail ("without medical or dosage advice") so you get useful, general answers instead of the AI either overreaching or getting cagey. And it asks for practical, not exhaustive, which matters when you\'re already tired.'],
+   ['Understand how training may need to change in perimenopause','What general research says about adjusting workouts.',
+    'I\'m in perimenopause and my usual workouts are leaving me more drained than before. Help me understand what general research says about adjusting training type or intensity during this transition, without giving me a personalized workout plan or specific exercise prescriptions.','',
+    'This prompt separates two things people usually ask for in one breath, understanding and prescription. Asking for what general research says keeps the AI in a summarizing role instead of an advising one, and naming the exclusion directly stops it from drifting into a plan built for a body it knows nothing about.'],
+   ['Start strength training with the right questions','Let the AI ask about your starting point, then map what to consider.',
+    'I\'m in perimenopause and want to start strength training but don\'t know where to begin. Ask me about my current activity level and any joint or injury concerns, then help me think through what a beginner-friendly weekly structure could look like. Don\'t give me specific weights, reps, or a rigid program, just help me understand what to consider.','',
+    'Asking AI for "a workout plan" invites a confident, specific program that has no idea about your joints, your history, or your actual starting point. Asking it to gather context first and stick to considerations rather than prescriptions keeps it in the role it\'s actually suited for, a thinking partner and not your trainer.'],
+   ['Compare exercise and hormone therapy for bone and muscle','Two evidence categories side by side, with no verdict.',
+    'I\'m postmenopausal and want to understand how exercise and hormone therapy each affect bone density and muscle health differently, based on general research, without recommending whether I should start HRT or a specific exercise program.','',
+    'This prompt asks the AI to compare two categories of evidence side by side instead of picking a winner, which is the trap most comparison questions fall into. Naming the two outcomes, bone density and muscle health, up front keeps the answer from collapsing into one flattened verdict, and excluding a recommendation on either intervention keeps a hormone therapy and program decision where it belongs, with a doctor.'],
+   ['Bring the receipts: a two-week food log','A simple daily log for a protein estimate to bring to your doctor.',
+    'I am postmenopausal and I want to track what I eat for two weeks so I can bring a real protein intake estimate to my next doctor\'s appointment, since my bone health depends on hitting a target. Without giving me medical or dosage advice, help me build a simple daily log format I can fill in by hand or text to you each evening.','',
+    'Asking the AI to build a tracking structure instead of asking it to evaluate your diet keeps the output as a tool you control, rather than letting the AI quietly slide into giving you nutrition targets it was never asked to verify.'],
+   ['Learn any topic: the evidence rule','Paste this first so every answer cites sources and states confidence.',
+    'Cite your sources (guidelines, systematic reviews, trials). Say how strong the evidence is, flag where experts disagree, and tell me when you\'re unsure. Don\'t give me personal medical advice.',
+    'Paste the evidence rule once at the start of a chat, then work through the steps in any order and replace [topic] with what you want to learn.',
+    EVIDENCE],
+   ['Learn any topic, step 1: Plain-language start','A friendly explanation plus what it leaves out.',
+    'Explain [topic] simply, as if to a smart friend with no medical background. Use short sentences, everyday words, and one example. Then list what this simple version leaves out.','',EVIDENCE],
+   ['Learn any topic, step 2: Map it','Break a topic into parts and show how they connect.',
+    'Break [topic] into 3–5 named parts, with 1–2 sentences each. Then show step by step how the parts connect, including key inputs, outputs, and decision points, and what changes the choice for different people.','',EVIDENCE],
+   ['Learn any topic, step 3: What matters first','The two or three concepts a beginner needs first.',
+    'What are the 2–3 most important concepts in [topic] for a beginner, and why does each matter? Then give me patterns or rules of thumb for quick recall. Mark which are well established and which are simplifications.','',EVIDENCE],
+   ['Learn any topic, step 4: Mistakes and blind spots','Common misunderstandings and outdated claims that still circulate.',
+    'What are the most common misunderstandings about [topic], and the most overlooked but important aspects? For each, explain why it matters and how to avoid the mistake. Include outdated or corrected claims that still circulate.','',EVIDENCE],
+   ['Learn any topic, step 5: Verify it','The five key claims with sources and confidence levels.',
+    'List the 5 most important claims you\'ve made about [topic]. For each, give the source, how I can check it myself, and your confidence level. Flag anything I should confirm in a primary source before relying on it.','',EVIDENCE],
+   ['Learn any topic, step 6: Teach me from zero','A step-by-step lesson with a check question after each step.',
+    'Teach me [topic] step by step, starting with what I need first. After each step, ask me one question to check my understanding. Tell me when I have enough foundation to move on.','',EVIDENCE],
+   ['Learn any topic, step 7: Practice on a scenario','Apply the topic to a fictional composite person.',
+    'Give me a fictional example to practice applying [topic], such as a composite person with a specific situation. Walk through how the considerations would apply, without telling me what to do in my own case.','',EVIDENCE],
+   ['Learn any topic, step 8: Clinician prep','Turn what you learned into questions for your provider.',
+    'Turn what I\'ve learned about [topic] into questions for my healthcare provider. Include what personal information to bring and which individual factors could change the answer.','',EVIDENCE]
+   ]}
+  ];
+
+  /* ---------- Render ---------- */
+  var lib=document.getElementById('library'), idx=document.getElementById('index');
+  var cards=[], cats=[], n=0;
+
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+  function pad(i){return i<10?'0'+i:''+i;}
+  function fillPrompt(box,text){
+    text.split(/(\[[^\]]+\])/).forEach(function(part){
+      if(/^\[[^\]]+\]$/.test(part)){var m=el('mark','ph',part);box.appendChild(m);}
+      else if(part)box.appendChild(document.createTextNode(part));
+    });
+  }
+
+  C.forEach(function(cat,ci){
+    var li=el('li');
+    var a=el('a','flex items-center justify-between gap-3 border border-rule bg-white hover:border-plum-300 hover:bg-plum-50 transition-colors px-4 py-3.5 rounded-sm text-[14px] text-ink');
+    a.href='#'+cat.id;
+    a.appendChild(el('span','',cat.name));
+    a.appendChild(el('span','mono text-[10px] text-plum-600 border border-plum-300 px-2 py-0.5 rounded-full',String(cat.items.length)));
+    li.appendChild(a);idx.appendChild(li);
+
+    var sec=el('section','cat scroll-mt-40 pt-16 lg:pt-20');
+    sec.id=cat.id;sec.setAttribute('aria-labelledby',cat.id+'-h');
+    var head=el('div','flex items-center gap-4 mb-6');
+    head.appendChild(el('span','sec-num','§ '+pad(ci+1)));
+    head.appendChild(el('div','flex-1 h-px bg-rule'));
+    head.appendChild(el('span','mono text-[10px] text-plum-600 border border-plum-300 px-2 py-0.5 rounded-full',cat.items.length+' prompts'));
+    sec.appendChild(head);
+    var h2=el('h2','font-display font-light text-[clamp(1.75rem,3.5vw,2.75rem)] leading-[1.08] tracking-tight mb-4',cat.title);
+    h2.id=cat.id+'-h';sec.appendChild(h2);
+    var intro=el('div','max-w-3xl text-[16px] leading-[1.7] text-ink/70 space-y-3');
+    cat.intro.forEach(function(p){intro.appendChild(el('p','',p));});
+    if(cat.list){var ul=el('ul','list-disc pl-6 space-y-1');cat.list.forEach(function(t){ul.appendChild(el('li','',t));});intro.appendChild(ul);}
+    sec.appendChild(intro);
+
+    var grid=el('div','grid md:grid-cols-2 xl:grid-cols-3 gap-5 mt-8 items-start');
+    cat.items.forEach(function(it){
+      n++;var id='p'+n;
+      var card=el('article','card bg-white border border-rule rounded-sm p-6 flex flex-col gap-3 hover:border-plum-300 transition-colors');
+      card.setAttribute('data-search',(it[0]+' '+it[1]+' '+it[2]).toLowerCase());
+      card.appendChild(el('span','sec-num','PROMPT '+pad(n)));
+      card.appendChild(el('h3','font-display text-xl leading-[1.25] text-ink',it[0]));
+      card.appendChild(el('p','text-[14px] leading-[1.65] text-ink/65',it[1]));
+      var act=el('div','pt-1');
+      var btn=el('button','copy inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-ink text-paper text-[12px] tracking-wider uppercase font-medium hover:bg-plum-700 transition-colors','Copy prompt');
+      btn.type='button';btn.setAttribute('data-target',id);btn.setAttribute('aria-label','Copy prompt: '+it[0]);
+      act.appendChild(btn);card.appendChild(act);
+      var d=el('details','border-t border-rule pt-3 mt-1');
+      var s=el('summary','flex items-center gap-2 text-[13px] font-medium text-plum-600 hover:text-plum-800 py-1');
+      s.innerHTML='<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6"/></svg>';
+      s.appendChild(document.createTextNode('View prompt and why it works'));
+      d.appendChild(s);
+      var box=el('div','prompt mt-3 bg-paper border border-rule rounded-sm px-4 py-3 text-[14px] leading-[1.7] text-ink/85');
+      box.id=id;fillPrompt(box,it[2]);d.appendChild(box);
+      if(it[3])d.appendChild(el('p','mt-3 text-[13px] leading-[1.7] text-ink/70',it[3]));
+      var why=el('p','mt-3 text-[13px] leading-[1.7] text-ink/65');
+      why.appendChild(el('strong','text-ink font-semibold','Why this works. '));
+      why.appendChild(document.createTextNode(it[4]));
+      d.appendChild(why);card.appendChild(d);
+      grid.appendChild(card);cards.push(card);
+    });
+    sec.appendChild(grid);lib.appendChild(sec);cats.push(sec);
+  });
+
+  /* ---------- Search ---------- */
+  var q=document.getElementById('q'), status=document.getElementById('status'), empty=document.getElementById('empty'), total=cards.length;
+  status.textContent=total+' prompts';
+  q.addEventListener('input',function(){
+    var terms=q.value.toLowerCase().split(/\s+/).filter(Boolean), shown=0;
+    cards.forEach(function(c){
+      var hay=c.getAttribute('data-search');
+      var ok=terms.every(function(t){return hay.indexOf(t)>-1;});
+      c.hidden=!ok;if(ok)shown++;
+    });
+    cats.forEach(function(s){s.hidden=!s.querySelector('.card:not([hidden])');});
+    status.textContent=terms.length?('Showing '+shown+' of '+total+' prompts'):(total+' prompts');
+    empty.classList.toggle('hidden',shown!==0);
+  });
+
+  /* ---------- Copy ---------- */
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
+    ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+    var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);return ok;
+  }
+  function copyText(text){
+    if(navigator.clipboard&&window.isSecureContext)
+      return navigator.clipboard.writeText(text).then(function(){return true;},function(){return fallbackCopy(text);});
+    return Promise.resolve(fallbackCopy(text));
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('button.copy');if(!b)return;
+    copyText(document.getElementById(b.getAttribute('data-target')).textContent).then(function(ok){
+      b.textContent=ok?'Copied ✓':'Press Ctrl+C to copy';
+      b.classList.toggle('bg-plum-600',ok);
+      if(!ok)b.closest('.card').querySelector('details').open=true;
+      setTimeout(function(){b.textContent='Copy prompt';b.classList.remove('bg-plum-600');},2000);
+    });
+  });
+})();
+</script>

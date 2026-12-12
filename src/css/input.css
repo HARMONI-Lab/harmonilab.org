@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  body { @apply font-sans bg-paper text-ink antialiased; }
+  a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #5a2f87; outline-offset: 2px; }
+  .on-dark a:focus-visible, .on-dark button:focus-visible, .on-dark input:focus-visible, .on-dark textarea:focus-visible { outline-color: #d6bdea; }
+  summary { list-style: none; cursor: pointer; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@layer components {
+  .wrap { @apply max-w-[1400px] mx-auto px-6 lg:px-10; }
+  .font-display { font-family: 'Fraunces', Georgia, serif; font-optical-sizing: auto; font-variation-settings: "SOFT" 50; letter-spacing: -0.025em; }
+  .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #5a2f87; }
+  .sec-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; color: #956bbf; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .ink-link { background-image: linear-gradient(currentColor, currentColor); background-size: 0% 1px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .4s ease; }
+  .ink-link:hover { background-size: 100% 1px; }
+  .skip { position: absolute; left: -999px; top: 8px; z-index: 60; }
+  .skip:focus { left: 8px; }
+
+  .h1 { @apply font-display font-light text-[clamp(2.5rem,7vw,5.5rem)] leading-[0.98] tracking-tightest text-ink; }
+  .h2 { @apply font-display font-light text-[clamp(1.9rem,4.5vw,3.5rem)] leading-[1.05] tracking-tightest text-ink; }
+  .h2 strong, .h1 strong { @apply font-bold text-plum-600; }
+  .lead { @apply text-[17px] lg:text-[19px] leading-[1.65] text-ink/70; }
+  .body-text { @apply text-[16px] leading-[1.75] text-ink/70; }
+  .section { @apply py-20 lg:py-28 border-t border-rule; }
+
+  .btn { @apply inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-[12px] tracking-wider uppercase font-medium transition-colors; }
+  .btn-dark { @apply bg-ink text-paper hover:bg-plum-700; }
+  .btn-ghost { @apply border border-ink/25 text-ink hover:bg-ink hover:text-paper; }
+  .btn-light { @apply bg-paper text-ink hover:bg-plum-200; }
+  .tag { @apply inline-block mono text-[11px] tracking-wider uppercase px-3 py-1.5 rounded-full border border-rule text-ink/65 bg-paper; }
+  .badge { @apply inline-block mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded-full text-paper bg-plum-600; }
+  .panel { @apply rounded-2xl border border-rule bg-white/60 p-7 lg:p-8; }
+  .field { @apply w-full px-0 py-2 bg-transparent border-0 border-b border-paper/25 focus:border-plum-300 text-sm text-paper placeholder-paper/40 transition-colors; }
+
+  .legal p, .legal li { font-size: 16px; line-height: 1.75; color: rgba(26,19,32,.75); }
+  .legal p { margin: 0 0 1rem; }
+  .legal ul { list-style: disc; padding-left: 1.5rem; margin: 0 0 1rem; }
+  .legal li { margin-bottom: .4rem; }
+  .legal a { color: #5a2f87; text-decoration: underline; text-underline-offset: 3px; }
+  .legal a:hover { color: #321a4c; }
+  .legal strong { color: #1a1320; font-weight: 600; }
+
+  [aria-current="page"].navlink { @apply text-plum-600 font-semibold; }
+
+  /* SheDecoded prompt library */
+  .card[hidden], .cat[hidden] { display: none; }
+  summary .chev { transition: transform .2s ease; }
+  details[open] summary .chev { transform: rotate(90deg); }
+  .prompt { white-space: pre-wrap; overflow-wrap: anywhere; }
+  mark.ph { background: #ece0f5; color: #321a4c; border-radius: 3px; padding: 0 3px; }
+}

@@ -1,0 +1,93 @@
+---
+title: AXIOM · Evidence Retrieval for Health Education · HARMONI Lab
+description: AXIOM is a proprietary clinical evidence-retrieval server that grounds AI health education in verified sources, connects fragmented women's health research, and blocks answers that cite retracted studies. It educates; it does not diagnose.
+source: AXIOM page
+---
+<header class="pt-36 lg:pt-44 pb-20">
+    <div class="wrap">
+        <div class="flex flex-wrap items-center gap-3 border-b border-rule pb-4 mb-12">
+            <span class="eyebrow">AXIOM · Built by HARMONI Lab</span>
+            <span class="badge">Proprietary</span>
+            <span class="tag">For education · Does not diagnose</span>
+        </div>
+        <h1 class="h1 max-w-5xl">Health AI is only as trustworthy as the <strong>evidence beneath it.</strong></h1>
+        <p class="lead max-w-2xl mt-10">AXIOM is a clinical evidence-retrieval server. It supports educational clinical decision-making by grounding AI health education in verified, citable sources, connecting research that is fragmented across medical silos, and refusing to answer from studies that have been retracted.</p>
+        <div class="flex flex-wrap gap-3 mt-10">
+            <a href="#contact" class="btn btn-dark">Contact us</a>
+            <a href="#how" class="btn btn-ghost">How it works</a>
+        </div>
+    </div>
+</header>
+
+<section id="problem" class="section bg-cream" aria-labelledby="problem-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 01 · The problem</p>
+        <h2 id="problem-h" class="h2 max-w-4xl mb-8">Healthcare AI gives confident answers from <strong>outdated or unreliable evidence.</strong></h2>
+        <div class="grid md:grid-cols-3 gap-6 mt-12">
+            <div class="panel bg-paper"><p class="sec-num mb-3">01</p><h3 class="font-display text-2xl mb-3">Silent citation risk</h3><p class="body-text text-[15px]">A retracted paper does not leave a model's training data or a retrieval index. It sits there, indistinguishable from valid evidence, and gets cited with the same confidence.</p></div>
+            <div class="panel bg-paper"><p class="sec-num mb-3">02</p><h3 class="font-display text-2xl mb-3">Fragmented research</h3><p class="body-text text-[15px]">Women's health evidence is split across specialties such as cardiology, neurology, and endocrinology. An answer built from one silo misses what the others know.</p></div>
+            <div class="panel bg-paper"><p class="sec-num mb-3">03</p><h3 class="font-display text-2xl mb-3">No standard fix</h3><p class="body-text text-[15px]">Most retrieval pipelines are built for speed and relevance, not evidentiary integrity. Retraction checking is not a default feature of them.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="how" class="section" aria-labelledby="how-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 02 · How it works</p>
+        <h2 id="how-h" class="h2 max-w-4xl mb-12">A fail-closed gate between your AI and <strong>the evidence it relies on.</strong></h2>
+        <div class="grid lg:grid-cols-3 gap-6">
+            <div class="panel"><p class="sec-num mb-3">01</p><h3 class="font-display text-2xl mb-3">Retrieves verified sources</h3><p class="body-text text-[15px]">Answers are built from a maintained evidence base of citable research, not from whatever a model remembers from training.</p></div>
+            <div class="panel"><p class="sec-num mb-3">02</p><h3 class="font-display text-2xl mb-3">Connects medical silos</h3><p class="body-text text-[15px]">Evidence is linked across specialties, so an answer about the menopausal transition can draw on cardiovascular, neurological, and endocrine research together.</p></div>
+            <div class="panel"><p class="sec-num mb-3">03</p><h3 class="font-display text-2xl mb-3">Fails closed on retractions</h3><p class="body-text text-[15px]">A retraction gate checks every source an answer would cite. If a source has been withdrawn, or its status cannot be confirmed, the answer is blocked rather than quietly downgraded.</p></div>
+        </div>
+        <div class="mt-12 rounded-2xl border border-rule bg-cream p-7 lg:p-10">
+            <p class="eyebrow mb-6">System overview</p>
+            <ol class="grid md:grid-cols-4 gap-4 mono text-[12px] tracking-wider uppercase text-center">
+                <li class="rounded-xl border border-rule bg-paper p-5">Learner or educator question</li>
+                <li class="rounded-xl border border-plum-300 bg-plum-50 p-5 text-plum-700">Evidence retrieval across silos</li>
+                <li class="rounded-xl border border-plum-600 bg-plum-600 text-paper p-5">Retraction gate · fail-closed</li>
+                <li class="rounded-xl border border-rule bg-paper p-5">Cited educational answer</li>
+            </ol>
+            <p class="text-[14px] text-ink/60 mt-6">Full architecture, evaluation results, and integration details are shared with partners under NDA as part of a technical review.</p>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="section" aria-labelledby="edu-h">
+    <div class="wrap grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5">
+            <p class="sec-num mb-4">§ 03 · Scope</p>
+            <h2 id="edu-h" class="h2">Built for <strong>education</strong>, not individual clinical advice.</h2>
+        </div>
+        <div class="lg:col-span-7">
+            <p class="body-text mb-5">Our benchmarks showed how unevenly health AI performs across patients (YentlBench) and across medical specialties (MenoBench), both <a href="index.html#benchmarks" class="text-plum-600 underline underline-offset-4">open benchmarks</a>. Those results led us to orient AXIOM toward health education rather than guidance for any one person.</p>
+            <div class="grid sm:grid-cols-2 gap-5 mt-8">
+                <div class="panel"><p class="eyebrow mb-3">AXIOM does</p><ul class="body-text text-[15px] space-y-2 list-disc pl-5"><li>Retrieve and cite verified research</li><li>Connect evidence across specialties</li><li>Block answers that cite retracted work</li><li>Support teaching and learning</li></ul></div>
+                <div class="panel"><p class="eyebrow mb-3">AXIOM does not</p><ul class="body-text text-[15px] space-y-2 list-disc pl-5"><li>Diagnose or treat any condition</li><li>Advise on an individual's care</li><li>Replace a clinician's judgment</li><li>Make clinical decisions on its own</li></ul></div>
+            </div>
+            <p class="text-[14px] text-ink/60 mt-6">See our <a href="disclaimer.html" class="underline underline-offset-4">Medical &amp; Research Disclaimer</a>.</p>
+        </div>
+    </div>
+</section>
+
+<section id="who" class="section bg-cream" aria-labelledby="who-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 04 · Who it's for</p>
+        <h2 id="who-h" class="h2 max-w-3xl mb-12">Teams whose educational content <strong>has to hold up under review.</strong></h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="panel bg-paper"><h3 class="font-display text-2xl mb-3">Health education platforms</h3><p class="body-text text-[15px]">Products that teach patients or the public about health and need every citation to be current and defensible.</p></div>
+            <div class="panel bg-paper"><h3 class="font-display text-2xl mb-3">Medical and clinical training programs</h3><p class="body-text text-[15px]">Programs that want learners to see what the evidence says, across specialties, with its status in view.</p></div>
+            <div class="panel bg-paper"><h3 class="font-display text-2xl mb-3">Digital health teams</h3><p class="body-text text-[15px]">Teams building AI-generated health content who need evidentiary integrity as a requirement, not an afterthought.</p></div>
+            <div class="panel bg-paper"><h3 class="font-display text-2xl mb-3">Research and evaluation groups</h3><p class="body-text text-[15px]">Groups surfacing scientific literature to end users, where a single withdrawn citation is a trust problem.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="partner" class="section bg-ink text-paper on-dark" aria-labelledby="partner-h">
+    <div class="wrap max-w-3xl">
+        <h2 id="partner-h" class="font-display font-light text-[clamp(1.9rem,4.5vw,3.25rem)] leading-[1.05] tracking-tightest mb-6"><span class="font-bold text-plum-300">Questions?</span></h2>
+        <p class="text-[17px] leading-[1.65] text-paper/70 mb-5">We'd be glad to hear from you.</p>
+        <a href="#contact" class="btn btn-light mt-4">Contact us</a>
+        <p class="text-xs text-paper/45 mt-6">Please do not include health information in your message.</p>
+    </div>
+</section>

@@ -1,15 +1,17 @@
 {
   "name": "harmonilab-site",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "description": "Static site for HARMONI Lab (harmonilab.org)",
   "scripts": {
-    "build:tailwind": "npx tailwindcss -i ./src/input.css -o ./dist/tailwind.css --minify",
-    "build:site": "npm run build:tailwind && npx babel src --out-dir dist --extensions \".js,.jsx,.ts,.tsx,.html\" --copy-files",
-    "start": "npx http-server . -p 8000"
+    "build:css": "tailwindcss -c tailwind.config.js -i src/css/input.css -o assets/site.css --minify",
+    "build:html": "node scripts/build.mjs",
+    "build": "npm run build:css && npm run build:html",
+    "dev": "npm run build && npx http-server . -p 8000 -c-1",
+    "start": "npx http-server . -p 8000 -c-1"
   },
+  "engines": { "node": ">=18" },
   "devDependencies": {
-    "@babel/cli": "^7.23.0",
-    "@babel/core": "^7.23.0",
-    "tailwindcss": "^3.5.0"
+    "tailwindcss": "^3.4.19"
   }
 }

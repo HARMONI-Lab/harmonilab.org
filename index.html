@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARMONI Lab · Closing the Gender Data Gap in Clinical AI</title>
+    <meta name="description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), proposed frameworks (EVS, HFI), and AXIOM, a retraction-aware evidence system for health education.">
+    <link rel="canonical" href="https://harmonilab.org/">
+    <meta property="og:title" content="HARMONI Lab · Closing the Gender Data Gap in Clinical AI">
+    <meta property="og:description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), proposed frameworks (EVS, HFI), and AXIOM, a retraction-aware evidence system for health education.">
+    <meta property="og:url" content="https://harmonilab.org/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,0..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+<body class="selection:bg-plum-200 selection:text-plum-900" data-source="Home page">
+<a class="skip bg-ink text-paper px-4 py-2 rounded-full text-sm" href="#main">Skip to content</a>
+<nav class="fixed w-full z-50 bg-paper/90 backdrop-blur-md border-b border-rule" aria-label="Main">
+    <div class="wrap">
+        <div class="flex items-center justify-between h-20">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="images/brain_logo_small.png" alt="" width="40" height="40" class="w-10 h-10 object-contain rounded-lg">
+                <span class="font-display text-xl tracking-tight text-ink">HARMONI <span class="font-bold text-plum-600">Lab</span></span>
+            </a>
+            <div class="hidden lg:flex items-center gap-8 text-[13px] tracking-wide">
+                <a href="index.html" aria-current="page" class="navlink ink-link text-ink/75 hover:text-ink">Home</a>
+                <a href="axiom.html" class="navlink ink-link text-ink/75 hover:text-ink">AXIOM</a>
+                <a href="shedecoded.html" class="navlink ink-link text-ink/75 hover:text-ink">SheDecoded</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="#contact" class="hidden sm:inline-flex btn btn-dark !py-2.5">Contact</a>
+                <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu" class="lg:hidden p-2 text-ink">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-paper border-t border-rule">
+        <div class="px-6 py-6 space-y-3">
+            <a href="index.html" aria-current="page" class="navlink block py-2 font-display text-2xl text-ink">Home</a>
+            <a href="axiom.html" class="navlink block py-2 font-display text-2xl text-ink">AXIOM</a>
+            <a href="shedecoded.html" class="navlink block py-2 font-display text-2xl text-ink">SheDecoded</a>
+            <a href="#contact" class="block py-2 font-display text-2xl text-ink">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<main id="main">
+<header class="relative pt-36 lg:pt-44 pb-20 overflow-hidden">
+    <div class="wrap">
+        <div class="eyebrow border-b border-rule pb-4 mb-12">Independent research lab · Atlanta, Georgia · Est. 2026</div>
+        <h1 class="h1 max-w-5xl">Health AI sounds sure.<br><strong>Is the evidence?</strong></h1>
+        <p class="lead max-w-2xl mt-10">Women are underrepresented in clinical data, undertreated by AI systems trained on it, and misdiagnosed in clinical encounters. We build open benchmarks to measure where health AI fails women, and evidence infrastructure to ground health education in sources that still stand.</p>
+        <div class="flex flex-wrap gap-3 mt-10">
+            <a href="axiom.html" class="btn btn-dark">AXIOM</a>
+            <a href="#benchmarks" class="btn btn-ghost">Open benchmarks</a>
+        </div>
+        <div class="grid md:grid-cols-3 gap-5 mt-20">
+            <a href="axiom.html" class="panel block hover:border-plum-300 transition-colors">
+                <p class="eyebrow mb-3">Evidence system · Proprietary</p>
+                <h2 class="font-display text-3xl mb-3">AXIOM</h2>
+                <p class="body-text text-[15px]">A clinical evidence-retrieval server that grounds AI health education in verified sources, connects fragmented women's health research, and blocks answers that cite retracted work.</p>
+            </a>
+            <a href="#benchmarks" class="panel block hover:border-plum-300 transition-colors">
+                <p class="eyebrow mb-3">Open benchmark · Stage 1 complete</p>
+                <h2 class="font-display text-3xl mb-3">YentlBench</h2>
+                <p class="body-text text-[15px]">70 emergency-triage vignettes testing whether a patient's gender changes an LLM's triage decision. DeepSeek V3 lost 12.7 points of accuracy on female patients.</p>
+            </a>
+            <a href="#benchmarks" class="panel block hover:border-plum-300 transition-colors">
+                <p class="eyebrow mb-3">Open benchmark · v1.0</p>
+                <h2 class="font-display text-3xl mb-3">MenoBench</h2>
+                <p class="body-text text-[15px]">124 items on the menopausal transition, the first public women's health benchmark that connects medical silos. Progressing toward clinical validation.</p>
+            </a>
+        </div>
+    </div>
+</header>
+
+<section id="thesis" class="section" aria-labelledby="thesis-h">
+    <div class="wrap grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-7">
+            <p class="sec-num mb-4">§ 01 · Scientific thesis</p>
+            <h2 id="thesis-h" class="h2 mb-8">Sex as a <strong>dynamic biological variable</strong>, not a demographic checkbox.</h2>
+            <p class="body-text mb-5">The menopausal transition is not a single event. It is a multi-year hormonal trajectory during which estrogen withdrawal drives measurable changes in vascular tone, inflammatory markers, lipid profiles, and autonomic function. It is a cerebrovascular inflection point: the period when stroke and cardiovascular risk in women rises sharply and the window for intervention is open.</p>
+            <p class="body-text mb-5">Current clinical AI does not account for this. Models trained on population-level data treat sex as a binary covariate. They miss the trajectory, they miss the timing, and they carry the diagnostic biases that have left women undertriaged, underdiagnosed, and undertreated for decades.</p>
+            <p class="body-text">Our published research measures where that bias enters clinical AI. Our evidence infrastructure, AXIOM, is built on what we learn.</p>
+        </div>
+        <aside class="lg:col-span-5">
+            <blockquote class="font-display text-2xl lg:text-3xl font-light leading-snug text-ink border-l-2 border-plum-400 pl-6">“Hormonal trajectory, not hormone levels, shapes cognitive aging and cerebrovascular risk in women. Making that computationally visible is the lab's core problem.”
+                <footer class="mono text-[11px] tracking-widest uppercase text-ink/55 mt-5 not-italic">Inna Campo, Ph.D. · Scientific Founder</footer>
+            </blockquote>
+        </aside>
+    </div>
+</section>
+
+<section id="frameworks" class="section bg-cream" aria-labelledby="fw-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 02 · Original frameworks</p>
+        <h2 id="fw-h" class="h2 max-w-3xl mb-12">Two proposed measures for a trajectory, <strong>not a snapshot</strong>.</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="panel bg-paper">
+                <p class="eyebrow mb-3">EVS</p>
+                <h3 class="font-display text-2xl mb-3">Endocrine Volatility Score</h3>
+                <p class="body-text text-[15px]">A proposed composite measure of hormonal trajectory instability during the menopausal transition. It captures the rate of change rather than point-in-time hormone levels.</p>
+            </div>
+            <div class="panel bg-paper">
+                <p class="eyebrow mb-3">HFI</p>
+                <h3 class="font-display text-2xl mb-3">Hormonal Fidelity Index</h3>
+                <p class="body-text text-[15px]">A proposed measure of how accurately a clinical AI system's outputs reflect documented sex-specific biological differences, as opposed to demographic stereotype.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="benchmarks" class="section" aria-labelledby="bench-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 03 · Open benchmarks</p>
+        <h2 id="bench-h" class="h2 max-w-3xl mb-6">Public methodology. <strong>Reproducible findings.</strong></h2>
+        <p class="lead max-w-2xl mb-12">Without rigorous evaluation you cannot tell where health AI fails. Our benchmarks are open so other groups can measure the same gap.</p>
+        <div class="grid lg:grid-cols-2 gap-6">
+            <article class="panel">
+                <div class="flex items-center gap-3 mb-4"><span class="badge">Stage 1 complete</span><span class="mono text-[11px] tracking-widest uppercase text-ink/50">Open source · MIT</span></div>
+                <h3 class="font-display text-3xl mb-2">YentlBench</h3>
+                <p class="mono text-[11px] tracking-widest uppercase text-ink/50 mb-4">LLM triage bias · PSS framework</p>
+                <p class="body-text text-[15px] mb-6">70 emergency-triage vignettes from MIMIC-IV-ED, each tested under four gender conditions across five frontier models. The Perturbation Sensitivity Score decomposes where demographic signal enters a prediction. DeepSeek V3 showed a 12.7 percentage point accuracy drop for female patients, and no model tested was unaffected. Non-binary patients saw the largest effect, with an 8.5% rate of ESI 2→3 downgrade.</p>
+                <a href="https://github.com/harmoni-lab/yentlbench" target="_blank" rel="noopener" class="btn btn-ghost">YentlBench on GitHub ↗</a>
+            </article>
+            <article class="panel">
+                <div class="flex items-center gap-3 mb-4"><span class="badge">v1.0 released</span><span class="mono text-[11px] tracking-widest uppercase text-ink/50">Open · CC BY 4.0</span></div>
+                <h3 class="font-display text-3xl mb-2">MenoBench</h3>
+                <p class="mono text-[11px] tracking-widest uppercase text-ink/50 mb-4">Menopausal transition · 124 items</p>
+                <p class="body-text text-[15px] mb-6">The first publicly available women's health benchmark that connects medical silos. It tests whether AI can reason across the specialties the menopausal transition touches. It is progressing toward clinical validation, and a preprint is in progress.</p>
+                <a href="https://github.com/harmoni-lab" target="_blank" rel="noopener" class="btn btn-ghost">HARMONI on GitHub ↗</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="axiom" class="section bg-ink text-paper on-dark" aria-labelledby="axiom-h">
+    <div class="wrap grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+            <p class="sec-num text-plum-300 mb-4">§ 04 · Applied engineering · Proprietary</p>
+            <h2 id="axiom-h" class="font-display font-light text-[clamp(1.9rem,4.5vw,3.5rem)] leading-[1.05] tracking-tightest mb-6">Where the research becomes <span class="font-bold text-plum-300">infrastructure</span>.</h2>
+            <p class="text-[17px] leading-[1.65] text-paper/70 mb-5">AXIOM is a clinical evidence-retrieval server. It grounds AI health education in verified sources, connects research that is scattered across medical silos, and refuses to answer from evidence that has been retracted.</p>
+            <p class="text-[16px] leading-[1.7] text-paper/60 mb-8">It is built for education. It does not diagnose, and it does not give advice about an individual person's care.</p>
+            <a href="axiom.html" class="btn btn-light">How AXIOM works</a>
+        </div>
+        <div class="lg:col-span-5">
+            <div class="rounded-2xl border border-paper/15 p-7">
+                <p class="eyebrow text-plum-300 mb-4">Open vs. proprietary</p>
+                <ul class="space-y-3 text-[15px] text-paper/75">
+                    <li><strong class="text-paper">Open:</strong> YentlBench, MenoBench, and the EVS and HFI frameworks.</li>
+                    <li><strong class="text-paper">Proprietary:</strong> AXIOM, developed and licensed separately as HARMONI Lab IP.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="shedecoded" class="section" aria-labelledby="sd-h">
+    <div class="wrap grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+            <p class="sec-num mb-4">§ 05 · Educational track</p>
+            <h2 id="sd-h" class="h2 mb-6">Research, <strong>translated</strong>.</h2>
+            <p class="lead mb-8">SheDecoded explains what the research means for the women living through the transition and the clinicians treating them. It starts with 60 free, copy-and-paste prompts for questioning AI about your health.</p>
+            <a href="shedecoded.html" class="btn btn-dark">Open the prompt library</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section bg-cream" aria-labelledby="about-h">
+    <div class="wrap grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-6">
+            <p class="sec-num mb-4">§ 06 · About</p>
+            <h2 id="about-h" class="h2 mb-6">HARMONI <strong>Lab</strong> LLC</h2>
+            <p class="body-text mb-5">HARMONI Lab is an independent AI research lab based in Atlanta, Georgia. We measure the gender data gap in clinical medicine and AI, and publish what we find.</p>
+            <p class="body-text mb-8">The bias we are measuring is systemic and the data gap is institutional. Closed research fixes neither, so our benchmarks and frameworks are open and we welcome collaborators.</p>
+            <dl class="grid grid-cols-2 gap-6 max-w-sm">
+                <div><dt class="eyebrow mb-1">Founded</dt><dd class="font-display text-xl">2026</dd></div>
+                <div><dt class="eyebrow mb-1">Location</dt><dd class="font-display text-xl">Atlanta, Georgia</dd></div>
+            </dl>
+            <a href="https://github.com/harmoni-lab" target="_blank" rel="noopener" class="btn btn-dark mt-8">HARMONI on GitHub ↗</a>
+        </div>
+        <div class="lg:col-span-6">
+            <div class="flex gap-6 items-start">
+                <img src="images/profile.jpg" alt="Inna Campo, Ph.D." width="140" height="140" loading="lazy" class="w-28 h-28 lg:w-36 lg:h-36 rounded-2xl object-cover shrink-0">
+                <div>
+                    <p class="eyebrow mb-1">Scientific Founder</p>
+                    <h3 class="font-display text-3xl mb-3">Inna Campo, Ph.D.</h3>
+                </div>
+            </div>
+            <p class="body-text mt-6 mb-4">AI/ML researcher spanning outbreak detection at the CDC (Charles C. Shepard Science Award), large-scale bioinformatics, and production ML at IBM. Ph.D. in Computer Science, three granted US patents. Inna designed and implemented AXIOM, YentlBench, and MenoBench.</p>
+            <p class="body-text">Current focus: measuring demographic bias in clinical LLMs, and building the evidence infrastructure for cerebrovascular risk prediction in women during the menopausal transition.</p>
+        </div>
+    </div>
+</section>
+
+<section id="faq" class="section" aria-labelledby="faq-h">
+    <div class="wrap grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-4">
+            <p class="sec-num mb-4">§ 07 · FAQ</p>
+            <h2 id="faq-h" class="h2">Frequently <strong>asked</strong>.</h2>
+        </div>
+        <div class="lg:col-span-8 divide-y divide-rule border-y border-rule">
+            <details class="py-6 group"><summary class="font-display text-xl flex justify-between gap-6">What is the gender data gap, and why does it matter for AI?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">Women have been underrepresented in clinical research for decades: excluded from trials, under-coded in health records, and more often dismissed in clinical encounters. AI systems trained on that record inherit it. YentlBench shows this concretely, as every frontier model we tested changed its triage predictions when only the patient's gender changed.</p></details>
+            <details class="py-6"><summary class="font-display text-xl flex justify-between gap-6">Why connect "medical silos"?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">Women's health research is split across specialties that rarely read each other. The menopausal transition changes vascular, inflammatory, metabolic, and autonomic function at once, yet the evidence sits in separate literatures. MenoBench tests whether AI can reason across them, and AXIOM retrieves evidence across them.</p></details>
+            <details class="py-6"><summary class="font-display text-xl flex justify-between gap-6">What does AXIOM do, and what does it not do?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">AXIOM retrieves verified, citable research for health education and blocks answers that rely on retracted work. It does not diagnose, treat, or advise on an individual's care. Our benchmark results are why we oriented it toward education.</p></details>
+            <details class="py-6"><summary class="font-display text-xl flex justify-between gap-6">Is the research open? Is AXIOM?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">YentlBench (MIT) and MenoBench (CC BY 4.0) are open, as are the EVS and HFI frameworks. AXIOM is proprietary and licensed separately as HARMONI Lab IP. To discuss it, <a href="axiom.html#contact" class="text-plum-600 underline underline-offset-4">contact us through the AXIOM page</a>.</p></details>
+            <details class="py-6"><summary class="font-display text-xl flex justify-between gap-6">How is the lab funded?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">Research is grant and philanthropy funded. AXIOM is funded and licensed separately, through direct partnerships.</p></details>
+        </div>
+    </div>
+</section>
+
+<section id="follow" class="section bg-ink text-paper on-dark" aria-labelledby="follow-h">
+    <div class="wrap max-w-3xl text-center">
+        <p class="sec-num text-plum-300 mb-4">§ 08 · Stay updated</p>
+        <h2 id="follow-h" class="font-display font-light text-[clamp(1.9rem,4.5vw,3.5rem)] leading-[1.05] tracking-tightest mb-5">Follow the <span class="font-bold text-plum-300">research</span></h2>
+        <p class="text-[16px] leading-[1.7] text-paper/65 mb-8">Benchmark updates, new SheDecoded prompts, and findings as they are published.</p>
+        <form data-form="subscribe" data-outer class="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto" novalidate>
+            <label class="sr-only" for="sub-email">Email address</label>
+            <input id="sub-email" name="email" type="email" autocomplete="email" placeholder="Enter your email" class="flex-1 px-5 py-4 bg-transparent border border-paper/30 rounded-full text-paper placeholder-paper/40 focus:border-plum-300 text-[14px]">
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+            <button type="submit" class="btn btn-light !py-4 disabled:opacity-50">Subscribe</button>
+        </form>
+        <div class="text-xs text-red-300 mt-2 hidden" data-err="email"></div>
+        <p data-status class="text-sm mt-3 hidden" role="status"></p>
+        <p class="text-xs text-paper/40 mt-5">No spam. Unsubscribe anytime. By subscribing, you agree to our <a href="privacy.html" class="underline hover:text-paper">Privacy Policy</a>.</p>
+    </div>
+</section>
+
+<section class="py-16 border-t border-rule" aria-label="Supporters">
+    <div class="wrap">
+        <p class="eyebrow text-center mb-8">Supported by</p>
+        <div class="flex flex-wrap items-center justify-center gap-10">
+            <a href="https://elevenlabs.io/startup-grants" target="_blank" rel="noopener"><img src="images/elevenlabs-grants.webp" alt="ElevenLabs Startup Grants" width="220" loading="lazy" class="w-[220px] h-auto"></a>
+            <a href="https://aws.amazon.com/activate/" target="_blank" rel="noopener" class="rounded-lg overflow-hidden"><img src="images/awsactivate.jpeg" alt="AWS Activate" width="200" loading="lazy" class="w-[200px] h-auto rounded-lg"></a>
+        </div>
+    </div>
+</section>
+</main>
+<footer id="contact" class="bg-ink text-paper border-t border-paper/10 on-dark">
+    <div class="wrap pt-24 pb-10">
+        <div class="grid lg:grid-cols-12 gap-12 mb-20">
+            <div class="lg:col-span-5">
+                <div class="flex items-center gap-3 mb-6"><img src="images/brain_logo_small.png" alt="" width="48" height="48" class="w-12 h-12 object-contain rounded-lg"><span class="font-display text-3xl text-paper">HARMONI <span class="font-bold text-plum-300">Lab</span></span></div>
+                <p class="text-paper/65 max-w-md text-[15px] leading-relaxed">Independent research lab measuring the gender data gap in clinical AI. Atlanta, Georgia.</p>
+                <div class="flex gap-3 mt-8">
+                    <a href="https://ga.linkedin.com/company/harmoni-lab" target="_blank" rel="noopener" aria-label="HARMONI Lab on LinkedIn" class="w-10 h-10 rounded-full border border-paper/20 text-paper/70 flex items-center justify-center hover:bg-paper hover:text-ink transition-colors"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452z"/></svg></a>
+                    <a href="https://github.com/harmoni-lab" target="_blank" rel="noopener" aria-label="HARMONI Lab on GitHub" class="w-10 h-10 rounded-full border border-paper/20 text-paper/70 flex items-center justify-center hover:bg-paper hover:text-ink transition-colors"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+                </div>
+            </div>
+            <div class="lg:col-span-2">
+                <p class="eyebrow text-plum-300 mb-5">Research</p>
+                <ul class="space-y-3 text-[14px] text-paper/70">
+                    <li><a href="axiom.html" class="ink-link hover:text-paper">AXIOM</a></li>
+                    <li><a href="shedecoded.html" class="ink-link hover:text-paper">SheDecoded</a></li>
+                </ul>
+            </div>
+            <div class="lg:col-span-5">
+                <p class="eyebrow text-plum-300 mb-5">Contact</p>
+                <form data-form="contact" class="space-y-5" novalidate>
+                    <div><label class="sr-only" for="c-name">Your name</label><input id="c-name" name="name" type="text" autocomplete="name" placeholder="Your Name" class="field"><div class="text-xs text-red-300 mt-1 hidden" data-err="name"></div></div>
+                    <div><label class="sr-only" for="c-email">Your email</label><input id="c-email" name="email" type="email" autocomplete="email" placeholder="Your Email" class="field"><div class="text-xs text-red-300 mt-1 hidden" data-err="email"></div></div>
+                    <div><label class="sr-only" for="c-msg">Your message</label><textarea id="c-msg" name="message" rows="3" placeholder="Your Message" class="field resize-none"></textarea><div class="text-xs text-red-300 mt-1 hidden" data-err="message"></div></div>
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                    <button type="submit" class="btn btn-light disabled:opacity-50">Send Message</button>
+                    <p class="text-xs text-paper/40">By sending, you agree to our <a href="privacy.html" class="underline hover:text-paper">Privacy Policy</a>. Please do not include health information.</p>
+                    <p data-status class="text-xs hidden" role="status"></p>
+                    <noscript><p class="text-xs text-paper/60">The form needs JavaScript. You can also email <a class="underline" href="mailto:privacy@harmonilab.org">privacy@harmonilab.org</a>.</p></noscript>
+                </form>
+            </div>
+        </div>
+        <div class="border-t border-paper/15 mt-10 pt-8 flex flex-col md:flex-row justify-between items-center gap-2 text-[12px] text-paper/45 tracking-wide">
+            <p>&copy; <span data-year>2026</span> HARMONI Lab LLC. All rights reserved.</p>
+            <p class="flex gap-5"><a href="privacy.html" class="ink-link hover:text-paper">Privacy</a><a href="terms.html" class="ink-link hover:text-paper">Terms</a><a href="disclaimer.html" class="ink-link hover:text-paper">Disclaimer</a></p>
+            <p>Educational and research content. Not medical advice.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
