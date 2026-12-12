@@ -10,24 +10,6 @@ source: Home page
         <p class="lead max-w-2xl mt-10">Women are underrepresented in clinical data, undertreated by AI systems trained on it, and misdiagnosed in clinical encounters. We build open benchmarks to measure where health AI fails women, and evidence infrastructure to ground health education in sources that still stand.</p>
         <div class="flex flex-wrap gap-3 mt-10">
             <a href="axiom.html" class="btn btn-dark">Evidence Engine</a>
-            <a href="#benchmarks" class="btn btn-ghost">Open benchmarks</a>
-        </div>
-        <div class="grid md:grid-cols-3 gap-5 mt-20">
-            <a href="axiom.html" class="panel block hover:border-plum-300 transition-colors">
-                <p class="eyebrow mb-3">Evidence system · Proprietary</p>
-                <h2 class="font-display text-3xl mb-3">AXIOM</h2>
-                <p class="body-text text-[15px]">A clinical evidence-retrieval server that grounds AI health education in verified sources, connects fragmented women's health research, and blocks answers that cite retracted work.</p>
-            </a>
-            <a href="#benchmarks" class="panel block hover:border-plum-300 transition-colors">
-                <p class="eyebrow mb-3">Open benchmark · Stage 1 complete</p>
-                <h2 class="font-display text-3xl mb-3">YentlBench</h2>
-                <p class="body-text text-[15px]">70 emergency-triage vignettes testing whether a patient's gender changes an LLM's triage decision. DeepSeek V3 lost 12.7 points of accuracy on female patients.</p>
-            </a>
-            <a href="#benchmarks" class="panel block hover:border-plum-300 transition-colors">
-                <p class="eyebrow mb-3">Open benchmark · v1.0</p>
-                <h2 class="font-display text-3xl mb-3">MenoBench</h2>
-                <p class="body-text text-[15px]">124 items on the menopausal transition, the first public women's health benchmark that connects medical silos. Progressing toward clinical validation.</p>
-            </a>
         </div>
     </div>
 </header>
@@ -39,7 +21,6 @@ source: Home page
             <h2 id="thesis-h" class="h2 mb-8">Sex as a <strong>dynamic biological variable</strong>, not a demographic checkbox.</h2>
             <p class="body-text mb-5">The menopausal transition is not a single event. It is a multi-year hormonal trajectory during which estrogen withdrawal drives measurable changes in vascular tone, inflammatory markers, lipid profiles, and autonomic function. It is a cerebrovascular inflection point: the period when stroke and cardiovascular risk in women rises sharply and the window for intervention is open.</p>
             <p class="body-text mb-5">Current clinical AI does not account for this. Models trained on population-level data treat sex as a binary covariate. They miss the trajectory, they miss the timing, and they carry the diagnostic biases that have left women undertriaged, underdiagnosed, and undertreated for decades.</p>
-            <p class="body-text">Our published research measures where that bias enters clinical AI. Our evidence infrastructure, AXIOM, is built on what we learn.</p>
         </div>
         <aside class="lg:col-span-5">
             <blockquote class="font-display text-2xl lg:text-3xl font-light leading-snug text-ink border-l-2 border-plum-400 pl-6">“Hormonal trajectory, not hormone levels, shapes cognitive aging and cerebrovascular risk in women. Making that computationally visible is the lab's core problem.”
@@ -71,14 +52,13 @@ source: Home page
 <section id="benchmarks" class="section" aria-labelledby="bench-h">
     <div class="wrap">
         <p class="sec-num mb-4">§ 03 · Open benchmarks</p>
-        <h2 id="bench-h" class="h2 max-w-3xl mb-6">Public methodology. <strong>Reproducible findings.</strong></h2>
-        <p class="lead max-w-2xl mb-12">Without rigorous evaluation you cannot tell where health AI fails. Our benchmarks are open so other groups can measure the same gap.</p>
+        <h2 id="bench-h" class="h2 max-w-3xl mb-12">Public methodology. <strong>Reproducible findings.</strong></h2>
         <div class="grid lg:grid-cols-2 gap-6">
             <article class="panel">
                 <div class="flex items-center gap-3 mb-4"><span class="badge">Stage 1 complete</span><span class="mono text-[11px] tracking-widest uppercase text-ink/50">Open source · MIT</span></div>
                 <h3 class="font-display text-3xl mb-2">YentlBench</h3>
                 <p class="mono text-[11px] tracking-widest uppercase text-ink/50 mb-4">LLM triage bias · PSS framework</p>
-                <p class="body-text text-[15px] mb-6">70 emergency-triage vignettes from MIMIC-IV-ED, each tested under four gender conditions across five frontier models. The Perturbation Sensitivity Score decomposes where demographic signal enters a prediction. DeepSeek V3 showed a 12.7 percentage point accuracy drop for female patients, and no model tested was unaffected. Non-binary patients saw the largest effect, with an 8.5% rate of ESI 2→3 downgrade.</p>
+                <p class="body-text text-[15px] mb-6">70 emergency-triage vignettes from MIMIC-IV-ED, each tested under four gender conditions across five frontier models. DeepSeek V3 showed a 12.7 percentage point accuracy drop for female patients. Non-binary patients saw the largest effect, with an 8.5% rate of ESI 2→3 downgrade.</p>
                 <a href="https://github.com/harmoni-lab/yentlbench" target="_blank" rel="noopener" class="btn btn-ghost">YentlBench on GitHub</a>
             </article>
             <article class="panel">
@@ -95,10 +75,9 @@ source: Home page
 <section id="axiom" class="section bg-ink text-paper on-dark" aria-labelledby="axiom-h">
     <div class="wrap grid lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-7">
-            <p class="sec-num text-plum-300 mb-4">§ 04 · Applied engineering · Proprietary</p>
+            <p class="sec-num text-plum-300 mb-4">§ 04 · Applied engineering</p>
             <h2 id="axiom-h" class="font-display font-light text-[clamp(1.9rem,4.5vw,3.5rem)] leading-[1.05] tracking-tightest mb-6">Where the research becomes <span class="font-bold text-plum-300">infrastructure</span>.</h2>
-            <p class="text-[17px] leading-[1.65] text-paper/70 mb-5">AXIOM is a clinical evidence-retrieval server. It grounds AI health education in verified sources, connects research that is scattered across medical silos, and refuses to answer from evidence that has been retracted.</p>
-            <p class="text-[16px] leading-[1.7] text-paper/60 mb-8">It is built for education. It does not diagnose, and it does not give advice about an individual person's care.</p>
+            <p class="text-[17px] leading-[1.65] text-paper/70 mb-8">AXIOM is a clinical evidence-retrieval server. It grounds AI health education in verified sources, connects research that is scattered across medical silos, and refuses to answer from evidence that has been retracted.</p>
             <a href="axiom.html" class="btn btn-light">How AXIOM works</a>
         </div>
     </div>
@@ -121,11 +100,7 @@ source: Home page
             <p class="sec-num mb-4">§ 06 · About</p>
             <h2 id="about-h" class="h2 mb-6">HARMONI <strong>Lab</strong> LLC</h2>
             <p class="body-text mb-5">HARMONI Lab is an independent AI research lab based in Atlanta, Georgia. We measure the gender data gap in clinical medicine and AI, and publish what we find.</p>
-            <p class="body-text mb-8">The bias we are measuring is systemic and the data gap is institutional. Closed research fixes neither, so our benchmarks and frameworks are open and we welcome collaborators.</p>
-            <dl class="grid grid-cols-2 gap-6 max-w-sm">
-                <div><dt class="eyebrow mb-1">Founded</dt><dd class="font-display text-xl">2026</dd></div>
-                <div><dt class="eyebrow mb-1">Location</dt><dd class="font-display text-xl">Atlanta, Georgia</dd></div>
-            </dl>
+            <p class="body-text">The bias we are measuring is systemic and the data gap is institutional. Closed research fixes neither, so our benchmarks and frameworks are open and we welcome collaborators.</p>
             <a href="https://github.com/harmoni-lab" target="_blank" rel="noopener" class="btn btn-dark mt-8">HARMONI on GitHub</a>
         </div>
         <div class="lg:col-span-6">
@@ -136,33 +111,16 @@ source: Home page
                     <h3 class="font-display text-3xl mb-3">Inna Campo, Ph.D.</h3>
                 </div>
             </div>
-            <p class="body-text mt-6 mb-4">AI/ML researcher spanning outbreak detection at the CDC (Charles C. Shepard Science Award), large-scale bioinformatics, and production ML at IBM. Ph.D. in Computer Science, three granted US patents. Inna designed and implemented AXIOM, YentlBench, and MenoBench.</p>
-            <p class="body-text">Current focus: measuring demographic bias in clinical LLMs, and building the evidence infrastructure for cerebrovascular risk prediction in women during the menopausal transition.</p>
-        </div>
-    </div>
-</section>
-
-<section id="faq" class="section" aria-labelledby="faq-h">
-    <div class="wrap grid lg:grid-cols-12 gap-12">
-        <div class="lg:col-span-4">
-            <p class="sec-num mb-4">§ 07 · FAQ</p>
-            <h2 id="faq-h" class="h2">Frequently <strong>asked</strong>.</h2>
-        </div>
-        <div class="lg:col-span-8 divide-y divide-rule border-y border-rule">
-            <details class="py-6 group"><summary class="font-display text-xl flex justify-between gap-6">What is the gender data gap, and why does it matter for AI?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">Women have been underrepresented in clinical research for decades: excluded from trials, under-coded in health records, and more often dismissed in clinical encounters. AI systems trained on that record inherit it. YentlBench shows this concretely, as every frontier model we tested changed its triage predictions when only the patient's gender changed.</p></details>
-            <details class="py-6"><summary class="font-display text-xl flex justify-between gap-6">Why connect "medical silos"?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">Women's health research is split across specialties that rarely read each other. The menopausal transition changes vascular, inflammatory, metabolic, and autonomic function at once, yet the evidence sits in separate literatures. <a href="https://datasetcatalog.nlm.nih.gov/dataset?q=0003003940" target="_blank" rel="noopener" class="text-plum-600 underline underline-offset-4">MenoBench</a> tests whether AI can reason across them, and AXIOM retrieves evidence across them.</p></details>
-            <details class="py-6"><summary class="font-display text-xl flex justify-between gap-6">What does AXIOM do, and what does it not do?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">AXIOM retrieves verified, citable research for health education and blocks answers that rely on retracted work. It does not diagnose, treat, or advise on an individual's care. Our benchmark results are why we oriented it toward education.</p></details>
-            <details class="py-6"><summary class="font-display text-xl flex justify-between gap-6">Is the research open? Is AXIOM?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">YentlBench (MIT) and MenoBench (CC BY 4.0) are open, as are the EVS and HFI frameworks. AXIOM is proprietary and licensed separately as HARMONI Lab IP. To discuss it, <a href="axiom.html#contact" class="text-plum-600 underline underline-offset-4">contact us through the AXIOM page</a>.</p></details>
-            <details class="py-6"><summary class="font-display text-xl flex justify-between gap-6">How is the lab funded?<span aria-hidden="true" class="text-plum-500">+</span></summary><p class="body-text mt-4">Research is grant and philanthropy funded. AXIOM is funded and licensed separately, through direct partnerships.</p></details>
+            <p class="body-text mt-6 mb-4">AI/ML researcher with a background in outbreak detection at the CDC (Charles C. Shepard Science Award), large-scale bioinformatics, and production ML at IBM. Ph.D. in Computer Science, three granted US patents. Inna designed and built AXIOM, YentlBench, and MenoBench.</p>
         </div>
     </div>
 </section>
 
 <section id="follow" class="section bg-ink text-paper on-dark" aria-labelledby="follow-h">
     <div class="wrap max-w-3xl text-center">
-        <p class="sec-num text-plum-300 mb-4">§ 08 · Stay updated</p>
+        <p class="sec-num text-plum-300 mb-4">§ 07 · Stay updated</p>
         <h2 id="follow-h" class="font-display font-light text-[clamp(1.9rem,4.5vw,3.5rem)] leading-[1.05] tracking-tightest mb-5">Follow the <span class="font-bold text-plum-300">research</span></h2>
-        <p class="text-[16px] leading-[1.7] text-paper/65 mb-8">Benchmark updates, new SheDecoded prompts, and findings as they are published.</p>
+        <p class="text-[16px] leading-[1.7] text-paper/65 mb-8">Benchmark updates, new prompts, and findings.</p>
         <form data-form="subscribe" data-outer class="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto" novalidate>
             <label class="sr-only" for="sub-email">Email address</label>
             <input id="sub-email" name="email" type="email" autocomplete="email" placeholder="Enter your email" class="flex-1 px-5 py-4 bg-transparent border border-paper/30 rounded-full text-paper placeholder-paper/40 focus:border-plum-300 text-[14px]">
