@@ -6,6 +6,7 @@
   "scripts": {
     "build:css": "tailwindcss -c tailwind.config.js -i src/css/input.css -o assets/site.css --minify",
     "build:html": "node scripts/build.mjs",
+    "build:pdf": "node scripts/build-pdf.mjs",
     "build": "npm run build:css && npm run build:html",
     "dev": "npm run build && npx http-server . -p 8000 -c-1",
     "start": "npx http-server . -p 8000 -c-1"
