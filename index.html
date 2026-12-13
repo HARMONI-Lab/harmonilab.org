@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HARMONI Lab · Closing the Gender Data Gap in Clinical AI</title>
-    <meta name="description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), proposed frameworks (EVS, HFI), and AXIOM, a retraction-aware evidence system for health education.">
+    <meta name="description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), AXIOM, a retraction-aware evidence system for health education, and proposed frameworks (EVS, HFI).">
     <link rel="canonical" href="https://harmonilab.org/">
     <meta property="og:title" content="HARMONI Lab · Closing the Gender Data Gap in Clinical AI">
-    <meta property="og:description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), proposed frameworks (EVS, HFI), and AXIOM, a retraction-aware evidence system for health education.">
+    <meta property="og:description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), AXIOM, a retraction-aware evidence system for health education, and proposed frameworks (EVS, HFI).">
     <meta property="og:url" content="https://harmonilab.org/">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://harmonilab.org/images/brain_logo_small.png">
@@ -31,6 +31,7 @@
             </a>
             <div class="hidden lg:flex items-center gap-8 text-[13px] tracking-wide">
                 <a href="index.html" aria-current="page" class="navlink ink-link text-ink/75 hover:text-ink">Home</a>
+                <a href="index.html#benchmarks" class="navlink ink-link text-ink/75 hover:text-ink">Benchmarks</a>
                 <a href="axiom.html" class="navlink ink-link text-ink/75 hover:text-ink">Evidence Engine</a>
                 <a href="shedecoded.html" class="navlink ink-link text-ink/75 hover:text-ink">Resources</a>
             </div>
@@ -45,6 +46,7 @@
     <div id="mobile-menu" class="hidden lg:hidden bg-paper border-t border-rule">
         <div class="px-6 py-6 space-y-3">
             <a href="index.html" aria-current="page" class="navlink block py-2 font-display text-2xl text-ink">Home</a>
+            <a href="index.html#benchmarks" class="navlink block py-2 font-display text-2xl text-ink">Benchmarks</a>
             <a href="axiom.html" class="navlink block py-2 font-display text-2xl text-ink">Evidence Engine</a>
             <a href="shedecoded.html" class="navlink block py-2 font-display text-2xl text-ink">Resources</a>
             <a href="#contact" class="block py-2 font-display text-2xl text-ink">Contact</a>
@@ -57,65 +59,48 @@
     <div class="wrap">
         <div class="eyebrow border-b border-rule pb-4 mb-12">Independent research lab · Atlanta, Georgia · Est. 2026</div>
         <h1 class="h1 max-w-5xl">Health AI sounds sure.<br><strong>Is the evidence?</strong></h1>
-        <p class="lead max-w-2xl mt-10">Women are underrepresented in clinical data, undertreated by AI systems trained on it, and misdiagnosed in clinical encounters. We build open benchmarks to measure where health AI fails women, and evidence infrastructure to ground health education in sources that still stand.</p>
+        <p class="lead max-w-2xl mt-10">Women are underrepresented in clinical data and underserved by the AI trained on it. We build open benchmarks that measure where health AI fails women, and evidence tools that ground health education in sources that still stand.</p>
         <div class="flex flex-wrap gap-3 mt-10">
-            <a href="axiom.html" class="btn btn-dark">Evidence Engine</a>
+            <a href="#benchmarks" class="btn btn-dark">Open benchmarks</a>
+        <a href="axiom.html" class="btn btn-ghost">AXIOM</a>
+        <a href="shedecoded.html" class="btn btn-ghost">Prompt library</a>
         </div>
     </div>
 </header>
 
-<section id="thesis" class="section" aria-labelledby="thesis-h">
+<section id="problem" class="section" aria-labelledby="problem-h">
     <div class="wrap grid lg:grid-cols-12 gap-12">
         <div class="lg:col-span-7">
-            <p class="sec-num mb-4">§ 01 · Scientific thesis</p>
-            <h2 id="thesis-h" class="h2 mb-8">Sex as a <strong>dynamic biological variable</strong>, not a demographic checkbox.</h2>
-            <p class="body-text mb-5">The menopausal transition is not a single event. It is a multi-year hormonal trajectory during which estrogen withdrawal drives measurable changes in vascular tone, inflammatory markers, lipid profiles, and autonomic function. It is a cerebrovascular inflection point: the period when stroke and cardiovascular risk in women rises sharply and the window for intervention is open.</p>
-            <p class="body-text mb-5">Current clinical AI does not account for this. Models trained on population-level data treat sex as a binary covariate. They miss the trajectory, they miss the timing, and they carry the diagnostic biases that have left women undertriaged, underdiagnosed, and undertreated for decades.</p>
+            <p class="sec-num mb-4">§ 01 · The problem</p>
+            <h2 id="problem-h" class="h2 mb-8">Health AI inherits <strong>the gaps in the evidence</strong> it learned from.</h2>
+            <p class="body-text mb-5">Women were excluded from clinical research for decades, and sex-disaggregated data is still thin. Models trained on that record inherit the gaps, along with the biases of the clinical encounters that produced it.</p>
+            <p class="body-text mb-5">These failures are hard to see because the answers sound equally confident either way. We work on two things: measuring where models behave differently for women, and grounding health education in evidence that is current, connected across specialties, and not retracted.</p>
         </div>
         <aside class="lg:col-span-5">
-            <blockquote class="font-display text-2xl lg:text-3xl font-light leading-snug text-ink border-l-2 border-plum-400 pl-6">“Hormonal trajectory, not hormone levels, shapes cognitive aging and cerebrovascular risk in women. Making that computationally visible is the lab's core problem.”
+            <blockquote class="font-display text-2xl lg:text-3xl font-light leading-snug text-ink border-l-2 border-plum-400 pl-6">“A health AI that sounds sure and is wrong costs women the most. We build the tools to measure that and to fix it.”
                 <footer class="mono text-[11px] tracking-widest uppercase text-ink/55 mt-5 not-italic">Inna Campo, Ph.D. · Scientific Founder</footer>
             </blockquote>
         </aside>
     </div>
 </section>
 
-<section id="frameworks" class="section bg-cream" aria-labelledby="fw-h">
+<section id="benchmarks" class="section bg-cream" aria-labelledby="bench-h">
     <div class="wrap">
-        <p class="sec-num mb-4">§ 02 · Original frameworks</p>
-        <h2 id="fw-h" class="h2 max-w-3xl mb-12">Two proposed measures for a trajectory, <strong>not a snapshot</strong>.</h2>
-        <div class="grid md:grid-cols-2 gap-6">
-            <div class="panel bg-paper">
-                <p class="eyebrow mb-3">EVS</p>
-                <h3 class="font-display text-2xl mb-3">Endocrine Volatility Score</h3>
-                <p class="body-text text-[15px]">A proposed composite measure of hormonal trajectory instability during the menopausal transition. It captures the rate of change rather than point-in-time hormone levels.</p>
-            </div>
-            <div class="panel bg-paper">
-                <p class="eyebrow mb-3">HFI</p>
-                <h3 class="font-display text-2xl mb-3">Hormonal Fidelity Index</h3>
-                <p class="body-text text-[15px]">A proposed measure of how accurately a clinical AI system's outputs reflect documented sex-specific biological differences, as opposed to demographic stereotype.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="benchmarks" class="section" aria-labelledby="bench-h">
-    <div class="wrap">
-        <p class="sec-num mb-4">§ 03 · Open benchmarks</p>
+        <p class="sec-num mb-4">§ 02 · Open benchmarks</p>
         <h2 id="bench-h" class="h2 max-w-3xl mb-12">Public methodology. <strong>Reproducible findings.</strong></h2>
         <div class="grid lg:grid-cols-2 gap-6">
-            <article class="panel">
+            <article class="panel bg-paper">
                 <div class="flex items-center gap-3 mb-4"><span class="badge">Stage 1 complete</span><span class="mono text-[11px] tracking-widest uppercase text-ink/50">Open source · MIT</span></div>
                 <h3 class="font-display text-3xl mb-2">YentlBench</h3>
                 <p class="mono text-[11px] tracking-widest uppercase text-ink/50 mb-4">LLM triage bias · PSS framework</p>
-                <p class="body-text text-[15px] mb-6">70 emergency-triage vignettes from MIMIC-IV-ED, each tested under four gender conditions across five frontier models. DeepSeek V3 showed a 12.7 percentage point accuracy drop for female patients. Non-binary patients saw the largest effect, with an 8.5% rate of ESI 2→3 downgrade.</p>
+                <p class="body-text text-[15px] mb-6">70 emergency-triage vignettes from MIMIC-IV-ED, each tested under four gender conditions across five frontier models.</p>
                 <a href="https://github.com/harmoni-lab/yentlbench" target="_blank" rel="noopener" class="btn btn-ghost">YentlBench on GitHub</a>
             </article>
-            <article class="panel">
+            <article class="panel bg-paper">
                 <div class="flex items-center gap-3 mb-4"><span class="badge">v1.0 released</span><span class="mono text-[11px] tracking-widest uppercase text-ink/50">Open · CC BY 4.0</span></div>
                 <h3 class="font-display text-3xl mb-2">MenoBench</h3>
                 <p class="mono text-[11px] tracking-widest uppercase text-ink/50 mb-4">Menopausal transition · 124 items</p>
-                <p class="body-text text-[15px] mb-6">The first publicly available women's health benchmark that connects medical silos. It tests whether AI can reason across the specialties the menopausal transition touches. It is progressing toward clinical validation, and a preprint is in progress.</p>
+                <p class="body-text text-[15px] mb-6">A publicly available women's health benchmark that connects medical silos. It tests whether AI can reason across the specialties the menopausal transition touches. It is progressing toward clinical validation, and a preprint is in progress.</p>
                 <a href="https://datasetcatalog.nlm.nih.gov/dataset?q=0003003940" target="_blank" rel="noopener" class="btn btn-ghost">MenoBench dataset record</a>
             </article>
         </div>
@@ -125,9 +110,9 @@
 <section id="axiom" class="section bg-ink text-paper on-dark" aria-labelledby="axiom-h">
     <div class="wrap grid lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-7">
-            <p class="sec-num text-plum-300 mb-4">§ 04 · Applied engineering</p>
+            <p class="sec-num text-plum-300 mb-4">§ 03 · Applied engineering</p>
             <h2 id="axiom-h" class="font-display font-light text-[clamp(1.9rem,4.5vw,3.5rem)] leading-[1.05] tracking-tightest mb-6">Where the research becomes <span class="font-bold text-plum-300">infrastructure</span>.</h2>
-            <p class="text-[17px] leading-[1.65] text-paper/70 mb-8">AXIOM is a clinical evidence-retrieval server. It grounds AI health education in verified sources, connects research that is scattered across medical silos, and refuses to answer from evidence that has been retracted.</p>
+            <p class="text-[17px] leading-[1.65] text-paper/70 mb-8">AXIOM is a clinical evidence-retrieval server. It grounds AI health education in verified sources, connects research that is scattered across medical silos, and refuses to answer from evidence that has been retracted. Ask it about a study that has since been withdrawn, and it blocks the answer instead of citing it.</p>
             <a href="axiom.html" class="btn btn-light">How AXIOM works</a>
         </div>
     </div>
@@ -136,7 +121,7 @@
 <section id="shedecoded" class="section" aria-labelledby="sd-h">
     <div class="wrap grid lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-7">
-            <p class="sec-num mb-4">§ 05 · Educational track</p>
+            <p class="sec-num mb-4">§ 04 · Educational track</p>
             <h2 id="sd-h" class="h2 mb-6">Research, <strong>translated</strong>.</h2>
             <p class="lead mb-8">SheDecoded explains what the research means for the women living through the transition and the clinicians treating them. It starts with 60 free, copy-and-paste prompts for questioning AI about your health.</p>
             <a href="shedecoded.html" class="btn btn-dark">Open the prompt library</a>
@@ -144,11 +129,31 @@
     </div>
 </section>
 
-<section id="about" class="section bg-cream" aria-labelledby="about-h">
+<section id="frameworks" class="section bg-cream" aria-labelledby="fw-h">
+    <div class="wrap">
+        <p class="sec-num mb-4">§ 05 · Proposed frameworks</p>
+        <h2 id="fw-h" class="h2 max-w-3xl mb-12">Sex-specific biology changes over time. <strong>Two proposed measures for it.</strong></h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="panel bg-paper">
+                <p class="eyebrow mb-3">EVS</p>
+                <h3 class="font-display text-2xl mb-3">Endocrine Volatility Score</h3>
+                <p class="body-text text-[15px]">A proposed composite measure of hormonal trajectory instability during the menopausal transition. It captures the rate of change rather than point-in-time hormone levels. Example: cardiovascular and cerebrovascular risk rises across this transition, which makes it a useful test case for trajectory-based measures.</p>
+            </div>
+            <div class="panel bg-paper">
+                <p class="eyebrow mb-3">HFI</p>
+                <h3 class="font-display text-2xl mb-3">Hormonal Fidelity Index</h3>
+                <p class="body-text text-[15px]">A proposed measure of how accurately a clinical AI system's outputs reflect documented sex-specific biological differences, as opposed to demographic stereotype. YentlBench measures whether outputs shift by gender. HFI asks whether those shifts are biologically warranted. <a href="#benchmarks" class="ink-link text-plum-600">See the benchmarks</a>.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section" aria-labelledby="about-h">
     <div class="wrap grid lg:grid-cols-12 gap-12">
         <div class="lg:col-span-6">
             <p class="sec-num mb-4">§ 06 · About</p>
             <h2 id="about-h" class="h2 mb-6">HARMONI <strong>Lab</strong> LLC</h2>
+            <p class="body-text mb-5">Our work has three parts: open benchmarks, AXIOM, and SheDecoded.</p>
             <p class="body-text mb-5">HARMONI Lab is an independent AI research lab based in Atlanta, Georgia. We measure the gender data gap in clinical medicine and AI, and publish what we find.</p>
             <p class="body-text">The bias we are measuring is systemic and the data gap is institutional. Closed research fixes neither, so our benchmarks and frameworks are open and we welcome collaborators.</p>
             <a href="https://github.com/harmoni-lab" target="_blank" rel="noopener" class="btn btn-dark mt-8">HARMONI on GitHub</a>
@@ -207,6 +212,7 @@
             <div class="lg:col-span-2">
                 <p class="eyebrow text-plum-300 mb-5">Research</p>
                 <ul class="space-y-3 text-[14px] text-paper/70">
+                    <li><a href="index.html#benchmarks" class="ink-link hover:text-paper">Benchmarks</a></li>
                     <li><a href="axiom.html" class="ink-link hover:text-paper">Evidence Engine</a></li>
                     <li><a href="shedecoded.html" class="ink-link hover:text-paper">Resources</a></li>
                 </ul>
