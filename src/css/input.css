@@ -49,7 +49,7 @@
 
   [aria-current="page"].navlink { @apply text-plum-600 font-semibold; }
 
-  /* SheDecoded prompt library */
+  /* She Decoded prompt library */
   .card[hidden], .cat[hidden] { display: none; }
   summary .chev { transition: transform .2s ease; }
   details[open] summary .chev { transform: rotate(90deg); }

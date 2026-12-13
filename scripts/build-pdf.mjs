@@ -34,7 +34,7 @@ const sections = C.map((cat, i) => `
 
 const toc = (pages) => C.map((c, i) => `<li><a href="#s${i + 1}"><span>${esc(c.title)}</span><i></i><em>${pages ? pages[i] : ''}</em></a></li>`).join('');
 
-const buildHtml = (pages) => `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>SheDecoded Prompt Library · HARMONI Lab</title>
+const buildHtml = (pages) => `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>She Decoded Prompt Library · HARMONI Lab</title>
 <style>
 @page{size:Letter;margin:0.8in 0.75in}
 body{font:10.5pt/1.55 Georgia,'Times New Roman',serif;color:#1a1a1a}
@@ -59,7 +59,7 @@ mark{background:#f1dff1;padding:0 2px}
   <p>${n} copy-and-paste prompts for questioning AI about your health, sorted by what you want to do. Each one works in Claude, ChatGPT, Gemini, or any chatbot you already use. Copy a prompt, fill in the [brackets], and paste it into your AI.</p>
   <p>Leave out names, dates of birth, and ID numbers. These prompts are educational and are not medical advice.</p>
   <ol>${toc(pages)}</ol>
-  <p class="foot">Curated by SheDecoded · harmonilab.org/shedecoded.html</p>
+  <p class="foot">Curated by She Decoded · harmonilab.org/shedecoded.html</p>
 </div>${sections}</body></html>`;
 
 const tmp = mkdtempSync(join(tmpdir(), 'pdf-'));

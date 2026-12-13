@@ -1,6 +1,6 @@
 # harmonilab.org
 
-Static site for HARMONI Lab: home (including the YentlBench and MenoBench summaries), AXIOM, SheDecoded, and legal pages. Served by GitHub Pages from the repo root (`CNAME` = harmonilab.org).
+Static site for HARMONI Lab: home (including the YentlBench and MenoBench summaries), AXIOM, She Decoded, and legal pages. Served by GitHub Pages from the repo root (`CNAME` = harmonilab.org).
 
 ## Layout
 
