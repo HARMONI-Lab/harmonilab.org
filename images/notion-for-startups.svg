@@ -1,0 +1,12 @@
+<svg width="230" height="40" viewBox="0 0 230 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Notion icon -->
+  <g transform="translate(2,4) scale(0.8)">
+    <path d="M3.258 3.117c2.07 1.597 2.829 1.526 6.586 1.313L33.5 2.787c.776 0 .97-.59.194-.955L29.227.235C27.93-.62 26.168-.264 24.76.235L2.095 1.822c-1.293.142-1.552.853-.776 1.455l1.94-.16z" fill="white"/>
+    <path d="M5.39 7.934v27.655c0 1.49.776 2.063 2.521 1.916l26.437-1.564c1.746-.146 1.94-1.158 1.94-2.397V6.183c0-1.238-.485-1.884-1.552-1.787L7.653 5.937C6.521 6.034 5.39 6.696 5.39 7.934z" fill="white"/>
+    <path d="M27.645 9.482c.194.878 0 1.757-.89 1.86l-1.293.244v20.388c-1.133.598-2.167.94-3.03.94-1.392 0-1.746-.437-2.78-1.724L12.73 19.313v11.274l2.683.598s0 1.758-2.456 1.758l-6.78.389c-.195-.389 0-1.355.68-1.517l1.746-.488V14.68L6.63 14.4c-.194-.878.291-2.136 1.618-2.244l7.284-.469 7.498 11.47V13.306l-2.26-.244c-.194-1.027.567-1.776 1.489-1.864l6.39-.389-.003.673z" fill="#111"/>
+  </g>
+  <!-- "Notion" text -->
+  <text x="38" y="27" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="18" font-weight="600" fill="white" letter-spacing="-0.3">Notion</text>
+  <!-- "for Startups" text -->
+  <text x="103" y="27" font-family="'Inter', 'Helvetica Neue', 'Arial', sans-serif" font-size="18" font-weight="400" fill="white" letter-spacing="-0.3">for Startups</text>
+</svg>
