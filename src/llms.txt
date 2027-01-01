@@ -1,0 +1,30 @@
+# HARMONI Lab
+
+> HARMONI Lab LLC is an independent AI research lab in Atlanta, Georgia (est. 2026) that measures where health AI fails women. It publishes open benchmarks, builds an evidence-retrieval system that refuses to cite retracted studies, and produces free educational resources. Scientific Founder: Inna Campo, Ph.D.
+
+HARMONI Lab's work is educational and research-oriented. It does not provide diagnosis or medical advice.
+
+## Key facts
+
+- YentlBench: open-source (MIT) benchmark of LLM emergency-triage bias. 70 vignettes from MIMIC-IV-ED, each tested under four gender conditions across five frontier models.
+- MenoBench: open (CC BY 4.0) 124-item benchmark on the menopausal transition that tests whether AI reasons across medical specialties. v1.0 released; progressing toward clinical validation.
+- AXIOM: clinical evidence-retrieval server that grounds AI health education in verified sources, connects fragmented women's health research, and blocks answers that cite retracted studies.
+- She Decoded Prompt Library: 60 free copy-and-paste prompts for questioning AI about your health.
+- Proposed frameworks: Endocrine Volatility Score (EVS) and Hormonal Fidelity Index (HFI).
+
+## Pages
+
+- [Home](https://harmonilab.org/): mission, benchmarks, frameworks, about
+- [AXIOM](https://harmonilab.org/axiom.html): how the evidence-retrieval system works
+- [She Decoded Prompt Library](https://harmonilab.org/shedecoded.html): 60 prompts for questioning health AI
+- [Terms](https://harmonilab.org/terms.html): licenses for benchmarks and content
+- [Privacy](https://harmonilab.org/privacy.html)
+- [Disclaimer](https://harmonilab.org/disclaimer.html)
+
+## Links
+
+- [GitHub](https://github.com/harmoni-lab)
+- [YentlBench repository](https://github.com/harmoni-lab/yentlbench)
+- [MenoBench dataset record](https://datasetcatalog.nlm.nih.gov/dataset?q=0003003940)
+- [She Decoded newsletter](https://shedecoded.substack.com)
+- [LinkedIn](https://www.linkedin.com/company/harmoni-lab)

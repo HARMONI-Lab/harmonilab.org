@@ -3,17 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HARMONI Lab</title>
+    <title>HARMONI Lab · Open Benchmarks for Health AI Bias in Women's Health</title>
     <meta name="description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), AXIOM, a retraction-aware evidence system for health education, and proposed frameworks (EVS, HFI).">
     <link rel="canonical" href="https://harmonilab.org/">
-    <meta property="og:title" content="HARMONI Lab">
+    <meta property="og:title" content="HARMONI Lab · Open Benchmarks for Health AI Bias in Women's Health">
     <meta property="og:description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), AXIOM, a retraction-aware evidence system for health education, and proposed frameworks (EVS, HFI).">
     <meta property="og:url" content="https://harmonilab.org/">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HARMONI Lab">
+    <meta property="og:locale" content="en_US">
     <meta property="og:image" content="https://harmonilab.org/images/brain_logo_small.png">
     <meta property="og:image:alt" content="HARMONI Lab logo">
     <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="HARMONI Lab · Open Benchmarks for Health AI Bias in Women's Health">
+    <meta name="twitter:description" content="HARMONI Lab is an independent research lab measuring where health AI fails women. Open benchmarks (YentlBench, MenoBench), AXIOM, a retraction-aware evidence system for health education, and proposed frameworks (EVS, HFI).">
     <meta name="twitter:image" content="https://harmonilab.org/images/brain_logo_small.png">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="author" content="HARMONI Lab">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable site summary">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://harmonilab.org/#org","name":"HARMONI Lab","legalName":"HARMONI Lab LLC","url":"https://harmonilab.org/","logo":"https://harmonilab.org/images/brain_logo.png","description":"Independent AI research lab in Atlanta, Georgia measuring where health AI fails women, through open benchmarks (YentlBench, MenoBench) and the AXIOM evidence-retrieval system.","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Atlanta","addressRegion":"GA","addressCountry":"US"},"founder":{"@type":"Person","name":"Inna Campo","honorificSuffix":"Ph.D.","jobTitle":"Scientific Founder"},"sameAs":["https://github.com/harmoni-lab","https://www.linkedin.com/company/harmoni-lab","https://shedecoded.substack.com"]},{"@type":"WebSite","@id":"https://harmonilab.org/#website","url":"https://harmonilab.org/","name":"HARMONI Lab","publisher":{"@id":"https://harmonilab.org/#org"},"inLanguage":"en"},{"@type":"Dataset","name":"MenoBench","description":"A 124-item open benchmark testing whether AI can reason across the medical specialties the menopausal transition touches.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@id":"https://harmonilab.org/#org"},"url":"https://datasetcatalog.nlm.nih.gov/dataset?q=0003003940"},{"@type":"SoftwareSourceCode","name":"YentlBench","description":"Open-source benchmark of LLM emergency-triage bias: 70 MIMIC-IV-ED vignettes tested under four gender conditions across five frontier models.","codeRepository":"https://github.com/harmoni-lab/yentlbench","license":"https://opensource.org/license/mit","author":{"@id":"https://harmonilab.org/#org"}}]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,0..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -59,11 +68,11 @@
     <div class="wrap">
         <div class="eyebrow border-b border-rule pb-4 mb-12">Independent research lab · Atlanta, Georgia · Est. 2026</div>
         <h1 class="h1 max-w-5xl">Health AI sounds sure.<br><strong>Is the evidence?</strong></h1>
-        <p class="lead max-w-2xl mt-10">Patient safety depends on whether health AI can interpret the clinical context. We build open benchmarks that test cross-specialty  and sex-specific medical reasoning, and evidence tools designed to ground health education in reliable, current research.</p>
+        <p class="lead max-w-2xl mt-10">Women are underrepresented in clinical data and underserved by the AI trained on it. We build open benchmarks that measure where health AI fails women, and evidence tools that ground health education in sources that still stand.</p>
         <div class="flex flex-wrap gap-3 mt-10">
             <a href="#benchmarks" class="btn btn-dark">Open benchmarks</a>
-        <a href="axiom.html" class="btn btn-ghost">Evidence Engine</a>
-        <a href="shedecoded.html" class="btn btn-ghost">Resourses</a>
+        <a href="axiom.html" class="btn btn-ghost">AXIOM</a>
+        <a href="shedecoded.html" class="btn btn-ghost">Prompt library</a>
         </div>
     </div>
 </header>
@@ -72,12 +81,12 @@
     <div class="wrap grid lg:grid-cols-12 gap-12">
         <div class="lg:col-span-7">
             <p class="sec-num mb-4">§ 01 · The problem</p>
-            <h2 id="problem-h" class="h2 mb-8">Patient safety depends on <strong>what</strong> health AI can reason across.</h2>
-            <p class="body-text mb-5">Gaps in medical research and clinical data can leave important patient contexts underrepresented in the evidence used to build and evaluate AI. For women, the missing context includes sex-specific biology, hormonal changes across the lifespan, and conditions that span several medical specialties.</p>
-            <p class="body-text mb-5">These gaps are a patient-safety problem, not only a fairness problem. We test whether AI accounts for clinically relevant sex-specific context and reasons accurately across specialties.</p>
+            <h2 id="problem-h" class="h2 mb-8">Health AI inherits <strong>the gaps in the evidence</strong> it learned from.</h2>
+            <p class="body-text mb-5">Women were excluded from clinical research for decades, and sex-disaggregated data is still thin. Models trained on that record inherit the gaps, along with the biases of the clinical encounters that produced it.</p>
+            <p class="body-text mb-5">These failures are hard to see because the answers sound equally confident either way. We work on two things: measuring where models behave differently for women, and grounding health education in evidence that is current, connected across specialties, and not retracted.</p>
         </div>
         <aside class="lg:col-span-5">
-            <blockquote class="font-display text-2xl lg:text-3xl font-light leading-snug text-ink border-l-2 border-plum-400 pl-6">“When health AI misses the clinical context, the consequences can reach the patient. We build tools to test what these systems understand and where they fail.”
+            <blockquote class="font-display text-2xl lg:text-3xl font-light leading-snug text-ink border-l-2 border-plum-400 pl-6">“A health AI that sounds sure and is wrong costs women the most. We build the tools to measure that and to fix it.”
                 <footer class="mono text-[11px] tracking-widest uppercase text-ink/55 mt-5 not-italic">Inna Campo, Ph.D. · Scientific Founder</footer>
             </blockquote>
         </aside>
@@ -153,8 +162,9 @@
         <div class="lg:col-span-6">
             <p class="sec-num mb-4">§ 06 · About</p>
             <h2 id="about-h" class="h2 mb-6">HARMONI <strong>Lab</strong> LLC</h2>
-            <p class="body-text mb-5">HARMONI Lab is an independent AI research lab based in Atlanta, Georgia. We study how gaps in medical evidence and clinical data can affect AI systems, and publish our methods and findings openly.</p>
-            <p class="body-text">Open methods make it easier for others to reproduce, challenge, and build on our work. Our benchmarks and proposed frameworks are publicly available, and we welcome research collaborators.</p>
+            <p class="body-text mb-5">Our work has three parts: open benchmarks, AXIOM, and She Decoded.</p>
+            <p class="body-text mb-5">HARMONI Lab is an independent AI research lab based in Atlanta, Georgia. We measure the gender data gap in clinical medicine and AI, and publish what we find.</p>
+            <p class="body-text">The bias we are measuring is systemic and the data gap is institutional. Closed research fixes neither, so our benchmarks and frameworks are open and we welcome collaborators.</p>
             <a href="https://github.com/harmoni-lab" target="_blank" rel="noopener" class="btn btn-dark mt-8">HARMONI on GitHub</a>
         </div>
         <div class="lg:col-span-6">
@@ -193,10 +203,6 @@
         <div class="flex flex-wrap items-center justify-center gap-10">
             <a href="https://elevenlabs.io/startup-grants" target="_blank" rel="noopener"><img src="images/elevenlabs-grants.webp" alt="ElevenLabs Startup Grants" width="220" loading="lazy" class="w-[220px] h-auto"></a>
             <a href="https://aws.amazon.com/activate/" target="_blank" rel="noopener" class="rounded-lg overflow-hidden"><img src="images/awsactivate.jpeg" alt="AWS Activate" width="200" loading="lazy" class="w-[200px] h-auto rounded-lg"></a>
-            <a href="https://startup.google.com" target="_blank" rel="noopener"><img src="images/google-for-startups.svg" alt="Google for Startups" width="200" loading="lazy" class="w-[200px] h-auto"></a>
-            <a href="https://www.notion.com/startups" target="_blank" rel="noopener"><img src="images/notion-for-startups.svg" alt="Notion for Startups" width="180" loading="lazy" class="w-[180px] h-auto"></a>
-            <a href="https://stripe.com/startups" target="_blank" rel="noopener"><img src="images/stripe-startups.svg" alt="Stripe Startups" width="120" loading="lazy" class="w-[120px] h-auto"></a>
-            <a href="https://neo4j.com/startup-program/" target="_blank" rel="noopener"><img src="images/neo4j-startup.svg" alt="Neo4j Startup Program" width="140" loading="lazy" class="w-[140px] h-auto"></a>
         </div>
     </div>
 </section>
